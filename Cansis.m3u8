@@ -1,4 +1,5 @@
 #EXTM3U
+#EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_5r2"
 #EXTINF:-1 tvg-id="aande.br" tvg-logo="https://i.ibb.co/9qdJ6cx/AE.png" group-title="Canais ⫸ Filmes e Séries",A&E FHD
 http://celoricdn.online:80/live/Lucas1234/Lucas1234/17574.m3u8
 #EXTINF:-1 tvg-id="aande.br" tvg-logo="https://i.ibb.co/9qdJ6cx/AE.png" group-title="Canais ⫸ Filmes e Séries",A&E FHD [H265]
