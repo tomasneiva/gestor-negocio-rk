@@ -1,3 +1,402 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="aande.br" tvg-logo="https://i.ibb.co/9qdJ6cx/AE.png" group-title="Canais ⫸ Filmes e Séries",A&E FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17574.m3u8
+#EXTINF:-1 tvg-id="aande.br" tvg-logo="https://i.ibb.co/9qdJ6cx/AE.png" group-title="Canais ⫸ Filmes e Séries",A&E FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113147.m3u8
+#EXTINF:-1 tvg-id="aande.br" tvg-logo="https://i.ibb.co/9qdJ6cx/AE.png" group-title="Canais ⫸ Filmes e Séries",A&E HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17575.m3u8
+#EXTINF:-1 tvg-id="aande.br" tvg-logo="https://i.ibb.co/9qdJ6cx/AE.png" group-title="Canais ⫸ Filmes e Séries",A&E SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113098.m3u8
+#EXTINF:-1 tvg-id="amc.br" tvg-logo="https://imgur.com/HDyv8Lj.jpeg" group-title="Canais ⫸ Filmes e Séries",AMC FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113102.m3u8
+#EXTINF:-1 tvg-id="amc.br" tvg-logo="https://imgur.com/HDyv8Lj.jpeg" group-title="Canais ⫸ Filmes e Séries",AMC FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113146.m3u8
+#EXTINF:-1 tvg-id="amc.br" tvg-logo="https://imgur.com/HDyv8Lj.jpeg" group-title="Canais ⫸ Filmes e Séries",AMC HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17987.m3u8
+#EXTINF:-1 tvg-id="amc.br" tvg-logo="https://imgur.com/HDyv8Lj.jpeg" group-title="Canais ⫸ Filmes e Séries",AMC SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113101.m3u8
+#EXTINF:-1 tvg-id="animalplanet.br" tvg-logo="https://i.ibb.co/7rDgtwL/Logo-Nova-1.png" group-title="Canais ⫸ Documentarios",Animal Planet FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17580.m3u8
+#EXTINF:-1 tvg-id="animalplanet.br" tvg-logo="https://i.ibb.co/7rDgtwL/Logo-Nova-1.png" group-title="Canais ⫸ Documentarios",Animal Planet FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113177.m3u8
+#EXTINF:-1 tvg-id="animalplanet.br" tvg-logo="https://i.ibb.co/6g8Y9cz/Logo-Nova-2.png" group-title="Canais ⫸ Documentarios",Animal Planet HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/408361.m3u8
+#EXTINF:-1 tvg-id="animalplanet.br" tvg-logo="https://i.ibb.co/S6Wz0FL/Logo-Nova-3.png" group-title="Canais ⫸ Documentarios",Animal Planet SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17584.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/JKQjqJM/FHD.png" group-title="Canais ⫸ Variedades",Arte 1 FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17586.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/zZ46nKk/HD.png" group-title="Canais ⫸ Variedades",Arte 1 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17587.m3u8
+#EXTINF:-1 tvg-id="axn.br" tvg-logo="https://i.ibb.co/Nn2z4TP/AXN.png" group-title="Canais ⫸ Filmes e Séries",AXN FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17592.m3u8
+#EXTINF:-1 tvg-id="axn.br" tvg-logo="https://i.ibb.co/Nn2z4TP/AXN.png" group-title="Canais ⫸ Filmes e Séries",AXN FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113160.m3u8
+#EXTINF:-1 tvg-id="axn.br" tvg-logo="https://i.ibb.co/Nn2z4TP/AXN.png" group-title="Canais ⫸ Filmes e Séries",AXN HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17891.m3u8
+#EXTINF:-1 tvg-id="axn.br" tvg-logo="https://i.ibb.co/Nn2z4TP/AXN.png" group-title="Canais ⫸ Filmes e Séries",AXN SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17892.m3u8
+#EXTINF:-1 tvg-id="bandnews.br" tvg-logo="https://i.ibb.co/MhQC5p6/FHD.png" group-title="Canais ⫸ Noticias",Band News FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17598.m3u8
+#EXTINF:-1 tvg-id="bandnews.br" tvg-logo="https://i.ibb.co/MhQC5p6/FHD.png" group-title="Canais ⫸ Noticias",Band News FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113206.m3u8
+#EXTINF:-1 tvg-id="bandnews.br" tvg-logo="https://i.ibb.co/C5NrwyX/HD.png" group-title="Canais ⫸ Noticias",Band News HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17600.m3u8
+#EXTINF:-1 tvg-id="bandnews.br" tvg-logo="https://i.ibb.co/zPfVVB6/SD.png" group-title="Canais ⫸ Noticias",Band News SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17602.m3u8
+#EXTINF:-1 tvg-id="bandsports.br" tvg-logo="https://i.ibb.co/s2TP3wM/band-sports-4.png" group-title="Canais ⫸ Esportes⚽",BandSports FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17604.m3u8
+#EXTINF:-1 tvg-id="bandsports.br" tvg-logo="https://i.ibb.co/NV6KzJR/band-sports-5.png" group-title="Canais ⫸ Esportes⚽",BandSports FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113136.m3u8
+#EXTINF:-1 tvg-id="bandsports.br" tvg-logo="https://i.ibb.co/ygrpByq/band-sports-2.png" group-title="Canais ⫸ Esportes⚽",BandSports HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17606.m3u8
+#EXTINF:-1 tvg-id="bandsports.br" tvg-logo="https://i.ibb.co/gt3tjHL/band-sports-3.png" group-title="Canais ⫸ Esportes⚽",BandSports SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113118.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/pw6bkvY/FHD.png" group-title="Canais ⫸ Variedades",BIS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18004.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/gWkSwYP/HD.png" group-title="Canais ⫸ Variedades",BIS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18005.m3u8
+#EXTINF:-1 tvg-id="agromais.br" tvg-logo="https://i.ibb.co/HB7FygB/H265.png" group-title="Canais ⫸ Infantil",CARTOONITO FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17611.m3u8
+#EXTINF:-1 tvg-id="agromais.br" tvg-logo="https://i.ibb.co/HB7FygB/H265.png" group-title="Canais ⫸ Infantil",CARTOONITO FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18252.m3u8
+#EXTINF:-1 tvg-id="agromais.br" tvg-logo="https://i.ibb.co/N2P5w7f/HD.png" group-title="Canais ⫸ Infantil",CARTOONITO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17612.m3u8
+#EXTINF:-1 tvg-id="agromais.br" tvg-logo="https://i.ibb.co/WtFys9T/SD.png" group-title="Canais ⫸ Infantil",CARTOONITO SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410506.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/4S45Vy8/HD.png" group-title="Canais ⫸ Religiosos",CANÇÃO NOVA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/36364.m3u8
+#EXTINF:-1 tvg-id="CANCAON" tvg-logo="https://i.ibb.co/fqf2wNd/cancaonova.png" group-title="Canais ⫸ Religiosos",CANÇÃO NOVA SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410214.m3u8
+#EXTINF:-1 tvg-id="cartoonnetwork.br" tvg-logo="https://i.ibb.co/rF8kdKK/CARTOON-NETWORK-5.png" group-title="Canais ⫸ Infantil",Cartoon Network FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/23495.m3u8
+#EXTINF:-1 tvg-id="cartoonnetwork.br" tvg-logo="https://i.ibb.co/rF8kdKK/CARTOON-NETWORK-5.png" group-title="Canais ⫸ Infantil",Cartoon Network FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113209.m3u8
+#EXTINF:-1 tvg-id="cartoonnetwork.br" tvg-logo="https://i.ibb.co/prk7Yz3/CARTOON-NETWORK-2.png" group-title="Canais ⫸ Infantil",Cartoon Network HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17617.m3u8
+#EXTINF:-1 tvg-id="cartoonnetwork.br" tvg-logo="https://i.ibb.co/6PNmJqL/CARTOON-NETWORK-4.png" group-title="Canais ⫸ Infantil",Cartoon Network SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410507.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="Canais ⫸ Cine SKY",Cine SKY 1
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/35643.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="Canais ⫸ Cine SKY",Cine SKY 2
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/35644.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="Canais ⫸ Cine SKY",Cine SKY 3
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/35645.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="Canais ⫸ Cine SKY",Cine SKY 4
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/35646.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="Canais ⫸ Cine SKY",Cine SKY 5
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/35647.m3u8
+#EXTINF:-1 tvg-id="cinemax.br" tvg-logo="https://i.ibb.co/RbK5gdr/CINEMAX.png" group-title="Canais ⫸ Filmes e Séries",Cinemax FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17621.m3u8
+#EXTINF:-1 tvg-id="cinemax.br" tvg-logo="https://i.ibb.co/RbK5gdr/CINEMAX.png" group-title="Canais ⫸ Filmes e Séries",Cinemax FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113166.m3u8
+#EXTINF:-1 tvg-id="cinemax.br" tvg-logo="https://i.ibb.co/RbK5gdr/CINEMAX.png" group-title="Canais ⫸ Filmes e Séries",Cinemax HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17623.m3u8
+#EXTINF:-1 tvg-id="cinemax.br" tvg-logo="https://i.ibb.co/RbK5gdr/CINEMAX.png" group-title="Canais ⫸ Filmes e Séries",Cinemax SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17625.m3u8
+#EXTINF:-1 tvg-id="cnnbrasil.br" tvg-logo="https://i.ibb.co/2SNmyQp/FHD.png" group-title="Canais ⫸ Noticias",CNN Brasil FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17538.m3u8
+#EXTINF:-1 tvg-id="cnnbrasil.br" tvg-logo="https://i.ibb.co/2SNmyQp/FHD.png" group-title="Canais ⫸ Noticias",CNN Brasil FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113207.m3u8
+#EXTINF:-1 tvg-id="cnnbrasil.br" tvg-logo="https://i.ibb.co/2qb55SX/HD.png" group-title="Canais ⫸ Noticias",CNN Brasil HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17540.m3u8
+#EXTINF:-1 tvg-id="cnnbrasil.br" tvg-logo="https://i.ibb.co/F56wdM6/SD.png" group-title="Canais ⫸ Noticias",CNN Brasil SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17542.m3u8
+#EXTINF:-1 tvg-id="combate.br" tvg-logo="https://i.ibb.co/C70xXjd/combate-2.png" group-title="Canais ⫸ Esportes⚽",Combate FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38277.m3u8
+#EXTINF:-1 tvg-id="combate.br" tvg-logo="https://i.ibb.co/C70xXjd/combate-2.png" group-title="Canais ⫸ Esportes⚽",Combate FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113145.m3u8
+#EXTINF:-1 tvg-id="combate.br" tvg-logo="https://i.ibb.co/pfZkBNQ/combate-4.png" group-title="Canais ⫸ Esportes⚽",Combate HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38276.m3u8
+#EXTINF:-1 tvg-id="combate.br" tvg-logo="https://i.ibb.co/qFmNcQh/combate-3.png" group-title="Canais ⫸ Esportes⚽",Combate SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113109.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png" group-title="Canais ⫸ Esportes⚽",Conmebol TV 1 FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18198.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png" group-title="Canais ⫸ Esportes⚽",Conmebol TV 1 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113233.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png" group-title="Canais ⫸ Esportes⚽",Conmebol TV 2 FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18201.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png" group-title="Canais ⫸ Esportes⚽",Conmebol TV 2 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113234.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png" group-title="Canais ⫸ Esportes⚽",Conmebol TV 3 FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18204.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png" group-title="Canais ⫸ Esportes⚽",Conmebol TV 4 FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113232.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/dGkX060/FHD.png" group-title="Canais ⫸ Variedades",Curta! FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17633.m3u8
+#EXTINF:-1 tvg-id="discoverchannel.br" tvg-logo="https://i.ibb.co/sb6BYrZ/discovery-FHD.png" group-title="Canais ⫸ Documentarios",Discovery Channel FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17639.m3u8
+#EXTINF:-1 tvg-id="discoverchannel.br" tvg-logo="https://i.ibb.co/sb6BYrZ/discovery-FHD.png" group-title="Canais ⫸ Documentarios",Discovery Channel FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113176.m3u8
+#EXTINF:-1 tvg-id="discoverchannel.br" tvg-logo="https://i.ibb.co/Xt5kmn5/discovery-hd.png" group-title="Canais ⫸ Documentarios",Discovery Channel HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17641.m3u8
+#EXTINF:-1 tvg-id="discoverchannel.br" tvg-logo="https://i.ibb.co/MBz63Lx/discovery-SD.png" group-title="Canais ⫸ Documentarios",Discovery Channel SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17643.m3u8
+#EXTINF:-1 tvg-id="discoveryhomehealth.br" tvg-logo="https://i.ibb.co/RbMxk1g/disc-h-h-fhd.png" group-title="Canais ⫸ Documentarios",Discovery Home & Health FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17645.m3u8
+#EXTINF:-1 tvg-id="discoveryhomehealth.br" tvg-logo="https://i.ibb.co/RbMxk1g/disc-h-h-fhd.png" group-title="Canais ⫸ Documentarios",Discovery Home & Health FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113223.m3u8
+#EXTINF:-1 tvg-id="discoveryhomehealth.br" tvg-logo="https://i.ibb.co/sFFMS5b/disc-h-h-hd.png" group-title="Canais ⫸ Documentarios",Discovery Home & Health HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17647.m3u8
+#EXTINF:-1 tvg-id="discoveryhomehealth.br" tvg-logo="https://i.ibb.co/4WDHhq9/disc-h-h-sd.png" group-title="Canais ⫸ Documentarios",Discovery Home & Health SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17649.m3u8
+#EXTINF:-1 tvg-id="discoverykids.br" tvg-logo="https://i.ibb.co/xYTTDJ0/disc-kids-5.png" group-title="Canais ⫸ Infantil",Discovery Kids FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17657.m3u8
+#EXTINF:-1 tvg-id="discoverykids.br" tvg-logo="https://i.ibb.co/xYTTDJ0/disc-kids-5.png" group-title="Canais ⫸ Infantil",Discovery Kids FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113215.m3u8
+#EXTINF:-1 tvg-id="discoverykids.br" tvg-logo="https://i.ibb.co/7CJPCPx/disc-kids-4.png" group-title="Canais ⫸ Infantil",Discovery Kids HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17659.m3u8
+#EXTINF:-1 tvg-id="discoveryscience.br" tvg-logo="https://i.ibb.co/bFD3rcr/Logo-Nova-3.png" group-title="Canais ⫸ Documentarios",Discovery Science FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17663.m3u8
+#EXTINF:-1 tvg-id="discoveryscience.br" tvg-logo="https://i.ibb.co/bFD3rcr/Logo-Nova-3.png" group-title="Canais ⫸ Documentarios",Discovery Science FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113174.m3u8
+#EXTINF:-1 tvg-id="discoveryscience.br" tvg-logo="https://i.ibb.co/yPZX28P/Logo-Nova-2.png" group-title="Canais ⫸ Documentarios",Discovery Science HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17665.m3u8
+#EXTINF:-1 tvg-id="discoveryscience.br" tvg-logo="https://i.ibb.co/d758HHc/Logo-Nova-1.png" group-title="Canais ⫸ Documentarios",Discovery Science SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17667.m3u8
+#EXTINF:-1 tvg-id="discoverytheater.br" tvg-logo="https://i.ibb.co/jD72KmV/Logo-Nova-1.png" group-title="Canais ⫸ Documentarios",Discovery Theater FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18243.m3u8
+#EXTINF:-1 tvg-id="discoverytheater.br" tvg-logo="https://i.ibb.co/jD72KmV/Logo-Nova-1.png" group-title="Canais ⫸ Documentarios",Discovery Theater FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113171.m3u8
+#EXTINF:-1 tvg-id="discoverytheater.br" tvg-logo="https://i.ibb.co/SJ8WndK/Logo-Nova-2.png" group-title="Canais ⫸ Documentarios",Discovery Theater HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18244.m3u8
+#EXTINF:-1 tvg-id="discoverytheater.br" tvg-logo="https://i.ibb.co/pP1Sb3p/Logo-Nova-3.png" group-title="Canais ⫸ Documentarios",Discovery Theater SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18245.m3u8
+#EXTINF:-1 tvg-id="discoveryturbo.br" tvg-logo="https://i.ibb.co/rfmFmgW/disc-turbo-fhd.png" group-title="Canais ⫸ Documentarios",Discovery Turbo FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17669.m3u8
+#EXTINF:-1 tvg-id="discoveryturbo.br" tvg-logo="https://i.ibb.co/rfmFmgW/disc-turbo-fhd.png" group-title="Canais ⫸ Documentarios",Discovery Turbo FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113173.m3u8
+#EXTINF:-1 tvg-id="discoveryturbo.br" tvg-logo="https://i.ibb.co/Kr0Tmd4/disc-turbo-hd.png" group-title="Canais ⫸ Documentarios",Discovery Turbo HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17671.m3u8
+#EXTINF:-1 tvg-id="discoveryturbo.br" tvg-logo="https://i.ibb.co/qJt6f5t/disc-turbo-sd.png" group-title="Canais ⫸ Documentarios",Discovery Turbo SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17673.m3u8
+#EXTINF:-1 tvg-id="discoveryworld.br" tvg-logo="https://i.ibb.co/qjZ6RgT/Logo-Nova-3.png" group-title="Canais ⫸ Documentarios",Discovery World FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17675.m3u8
+#EXTINF:-1 tvg-id="discoveryworld.br" tvg-logo="https://i.ibb.co/qjZ6RgT/Logo-Nova-3.png" group-title="Canais ⫸ Documentarios",Discovery World FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113172.m3u8
+#EXTINF:-1 tvg-id="discoveryworld.br" tvg-logo="https://i.ibb.co/GcJ7bMJ/Logo-Nova-2.png" group-title="Canais ⫸ Documentarios",Discovery World HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17677.m3u8
+#EXTINF:-1 tvg-id="discoveryworld.br" tvg-logo="https://i.ibb.co/9tsXWBv/Logo-Nova-1.png" group-title="Canais ⫸ Documentarios",Discovery World SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17679.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/gDgRHhP/FHD.png" group-title="Canais ⫸ Variedades",E! FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17694.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/kQTWjzT/HD.png" group-title="Canais ⫸ Variedades",E! HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17695.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/vQgJnPZ/FHD.png" group-title="Canais ⫸ Variedades",Fish TV FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17728.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/sQqfNqZ/HD.png" group-title="Canais ⫸ Variedades",Fish TV HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17730.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/N6DJD4D/SD.png" group-title="Canais ⫸ Variedades",Fish TV SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17732.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/pP2Jfsx/food-network-FHD.png" group-title="Canais ⫸ Variedades",Food Network FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17734.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/jVjNxrb/food-network-HD.png" group-title="Canais ⫸ Variedades",Food Network HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17736.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo SP FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38839.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",Globo SP HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38841.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",Globo SP SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38843.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo EPTV Campinas FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38845.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",Globo EPTV Campinas HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38847.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",Globo EPTV Campinas SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38849.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo EPTV Ribeirao Preto FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38853.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",Globo EPTV Ribeirao Preto HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38854.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",Globo EPTV Ribeirao Preto SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38855.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo EPTV Sul de Minas FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38859.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",Globo EPTV Sul de Minas HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38860.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",Globo Inter TV Grande Minas HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38874.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",Globo Inter TV Grande Minas SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38875.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO INTER VALE MG HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113058.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo Minas FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38881.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",Globo Minas HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38883.m3u8
+#EXTINF:-1 tvg-id="globonews.br" tvg-logo="https://i.ibb.co/mT8kBPd/FHD.png" group-title="Canais ⫸ Noticias",Globo News FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17782.m3u8
+#EXTINF:-1 tvg-id="globonews.br" tvg-logo="https://i.ibb.co/mT8kBPd/FHD.png" group-title="Canais ⫸ Noticias",Globo News FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113205.m3u8
+#EXTINF:-1 tvg-id="globonews.br" tvg-logo="https://i.ibb.co/SRCYV09/HD.png" group-title="Canais ⫸ Noticias",Globo News HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17784.m3u8
+#EXTINF:-1 tvg-id="globonews.br" tvg-logo="https://i.ibb.co/vDbCCtz/SD.png" group-title="Canais ⫸ Noticias",Globo News SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17786.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",Globo Nordeste FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38895.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",Globo Nordeste HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38897.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Nordeste",Globo Nordeste SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38899.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",Globo NSC TV Florianopolis FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38907.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",Globo NSC TV Florianopolis HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38909.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sul",Globo NSC TV Florianopolis SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38911.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",Globo RBS TV Pelotas FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38919.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",Globo RBS TV Porto Alegre FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38921.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",Globo RBS TV Porto Alegre HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38922.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sul",Globo RBS TV Porto Alegre SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38923.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Norte e Noroeste",Globo Rede Amazonica HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38926.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Norte e Noroeste",Globo Rede Amazonica Manaus FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38928.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Norte e Noroeste",Globo Rede Amazonica Manaus HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38930.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Norte e Noroeste",Globo Rede Amazonica Manaus SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38932.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Norte e Noroeste",Globo Rede Amazonica Rio Branco FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38936.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Norte e Noroeste",Globo Rede Amazonica Rio Branco HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38937.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Norte e Noroeste",Globo Rede Amazonica SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38927.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",Globo Rede Bahia FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38938.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",Globo Rede Bahia HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38939.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Nordeste",Globo Rede Bahia SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38940.m3u8
+#EXTINF:-1 tvg-id="globorj.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo RJ FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38941.m3u8
+#EXTINF:-1 tvg-id="globorj.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",Globo RJ SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38945.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",Globo RPC TV Curitiba FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38950.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",Globo RPC TV Curitiba HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38952.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sul",Globo RPC TV Curitiba SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38954.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Centro-Oeste",Globo Brasilia FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38965.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Centro-Oeste",Globo Brasilia FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38966.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Centro-Oeste",Globo Brasilia HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38967.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Centro-Oeste",Globo Brasilia SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38969.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV Gazeta Vitoria FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39000.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV Gazeta Vitoria HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39002.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV Gazeta Vitoria SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39004.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV Integracao Juiz de Fora FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39009.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Norte e Noroeste",Globo TV Liberal Belem FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39014.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Norte e Noroeste",Globo TV Liberal Belem HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39016.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Norte e Noroeste",Globo TV Liberal Belem SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39018.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO MARANHÃO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39024.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Centro-Oeste",Globo TV Morena HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39030.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Centro-Oeste",Globo TV Morena HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39032.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV Rio Sul FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39033.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV Rio Sul HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39034.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV Rio Sul SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39035.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV TEM Bauru FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39048.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV TEM Bauru HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39050.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV TEM Bauru SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39052.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV TEM Sao Jose do Rio Preto FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39061.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV TEM Sao Jose do Rio Preto FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39064.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV TEM Sao Jose do Rio Preto HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39063.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV TEM Sao Jose do Rio Preto SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39060.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV TEM Sorocaba SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39070.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV Tribuna Santos SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39074.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV Vanguarda S.J dos Campos FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/392513.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV Vanguarda S.J dos Campos HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/392512.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",Globo TV Vanguarda S.J dos Campos SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/392511.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Nordeste",Globo TV Verdes Mares Cariri SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39084.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",Globo TV Verdes Mares HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39088.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Nordeste",Globo TV Verdes Mares SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39090.m3u8
+#EXTINF:-1 tvg-id="gloob.br" tvg-logo="https://i.ibb.co/zfMH2P3/FHD.png" group-title="Canais ⫸ Infantil",Gloob FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18257.m3u8
+#EXTINF:-1 tvg-id="gloob.br" tvg-logo="https://i.ibb.co/zfMH2P3/FHD.png" group-title="Canais ⫸ Infantil",Gloob FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113210.m3u8
+#EXTINF:-1 tvg-id="gloob.br" tvg-logo="https://i.ibb.co/mzng7SB/HD.png" group-title="Canais ⫸ Infantil",Gloob HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18258.m3u8
+#EXTINF:-1 tvg-id="gloob.br" tvg-logo="https://i.ibb.co/82KxSwv/SD.png" group-title="Canais ⫸ Infantil",Gloob SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410504.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0td4ZN1/gnt-fhd.png" group-title="Canais ⫸ Variedades",GNT FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18007.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/wyY9Q3k/gnt-hd.png" group-title="Canais ⫸ Variedades",GNT HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18008.m3u8
+#EXTINF:-1 tvg-id="history2.br" tvg-logo="https://imgur.com/jsGuE6h.jpeg" group-title="Canais ⫸ Documentarios",H2 FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18246.m3u8
+#EXTINF:-1 tvg-id="history2.br" tvg-logo="https://imgur.com/jsGuE6h.jpeg" group-title="Canais ⫸ Documentarios",H2 FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113170.m3u8
+#EXTINF:-1 tvg-id="history2.br" tvg-logo="https://imgur.com/jsGuE6h.jpeg" group-title="Canais ⫸ Documentarios",H2 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18247.m3u8
+#EXTINF:-1 tvg-id="history2.br" tvg-logo="https://imgur.com/jsGuE6h.jpeg" group-title="Canais ⫸ Documentarios",H2 SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17886.m3u8
+#EXTINF:-1 tvg-id="hbo2.br" tvg-logo="https://i.ibb.co/C0f6z47/HBO2-fhd.png" group-title="Canais ⫸ HBO",HBO 2 FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18046.m3u8
+#EXTINF:-1 tvg-id="hbo2.br" tvg-logo="https://i.ibb.co/YfqJ7k5/HBO2-h265.png" group-title="Canais ⫸ HBO",HBO 2 FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113181.m3u8
+#EXTINF:-1 tvg-id="hbo2.br" tvg-logo="https://i.ibb.co/XypbmrZ/HBO2-hd.png" group-title="Canais ⫸ HBO",HBO 2 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18047.m3u8
+#EXTINF:-1 tvg-id="hbo2.br" tvg-logo="https://i.ibb.co/C90k2wf/HBO2-sd.png" group-title="Canais ⫸ HBO",HBO 2 SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39185.m3u8
+#EXTINF:-1 tvg-id="hbofamily.br" tvg-logo="https://i.ibb.co/hYgQx0G/Logo-Nova-7.png" group-title="Canais ⫸ HBO",HBO Family FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18049.m3u8
+#EXTINF:-1 tvg-id="hbofamily.br" tvg-logo="https://i.ibb.co/Nn6Z9XP/Logo-Nova-6.png" group-title="Canais ⫸ HBO",HBO FAMILY FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113183.m3u8
+#EXTINF:-1 tvg-id="hbofamily.br" tvg-logo="https://i.ibb.co/0VyWWfn/Logo-Nova-8.png" group-title="Canais ⫸ HBO",HBO Family HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18050.m3u8
+#EXTINF:-1 tvg-id="hbofamily.br" tvg-logo="https://i.ibb.co/5kYgM7t/Logo-Nova-9.png" group-title="Canais ⫸ HBO",HBO Family SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39186.m3u8
+#EXTINF:-1 tvg-id="hbo.br" tvg-logo="https://i.ibb.co/NLYVtGd/HBO-fhd.png" group-title="Canais ⫸ HBO",HBO FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18052.m3u8
+#EXTINF:-1 tvg-id="hbo.br" tvg-logo="https://i.ibb.co/Zz4mX0b/HBO-h265.png" group-title="Canais ⫸ HBO",HBO FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113180.m3u8
+#EXTINF:-1 tvg-id="hbo.br" tvg-logo="https://i.ibb.co/542V8WG/HBO-hd.png" group-title="Canais ⫸ HBO",HBO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18053.m3u8
+#EXTINF:-1 tvg-id="hbo.br" tvg-logo="https://i.ibb.co/bJG2Kwq/HBO-sd.png" group-title="Canais ⫸ HBO",HBO SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39184.m3u8
+#EXTINF:-1 tvg-id="hbomundi.br" tvg-logo="https://i.ibb.co/VY3gW5Y/hbo-mundi-fhd.png" group-title="Canais ⫸ HBO",HBO Mundi FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18055.m3u8
+#EXTINF:-1 tvg-id="hbomundi.br" tvg-logo="https://i.ibb.co/tzjKfjv/hbo-mundi-h265.png" group-title="Canais ⫸ HBO",HBO MUNDI FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113185.m3u8
+#EXTINF:-1 tvg-id="hbomundi.br" tvg-logo="https://i.ibb.co/m8FvwhF/hbo-mundi-hd.png" group-title="Canais ⫸ HBO",HBO Mundi HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18056.m3u8
+#EXTINF:-1 tvg-id="hbomundi.br" tvg-logo="https://i.ibb.co/znbY328/hbo-mundi-sd.png" group-title="Canais ⫸ HBO",HBO Mundi SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39187.m3u8
 #EXTINF:-1 tvg-id="hboplusbrasil.br" tvg-logo="https://i.ibb.co/KDkzgqQ/hbo-plus-fhd.png" group-title="Canais ⫸ HBO",HBO Plus FHD
 http://celoricdn.online:80/live/Lucas1234/Lucas1234/18058.m3u8
 #EXTINF:-1 tvg-id="hboplusbrasil.br" tvg-logo="https://i.ibb.co/CHVhSW2/hbo-plus-h265.png" group-title="Canais ⫸ HBO",HBO PLUS FHD [H265]
@@ -218,3 +617,1107 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/18072.m3u8
 http://celoricdn.online:80/live/Lucas1234/Lucas1234/18073.m3u8
 #EXTINF:-1 tvg-id="telecinecult.br" tvg-logo="https://i.ibb.co/qjfkK0t/tc-cult-h265.png" group-title="Canais ⫸ Telecine",Telecine Cult FHD [H265]
 http://celoricdn.online:80/live/Lucas1234/Lucas1234/113189.m3u8
+#EXTINF:-1 tvg-id="telecinecult.br" tvg-logo="https://i.ibb.co/sbw3BYm/tc-cult-hd.png" group-title="Canais ⫸ Telecine",Telecine Cult HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18074.m3u8
+#EXTINF:-1 tvg-id="telecinecult.br" tvg-logo="https://i.ibb.co/5LzzJbT/tc-cult-sd.png" group-title="Canais ⫸ Telecine",Telecine Cult SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18075.m3u8
+#EXTINF:-1 tvg-id="telecinefun.br" tvg-logo="https://i.ibb.co/mBB1BsB/tc-fun-fhd.png" group-title="Canais ⫸ Telecine",Telecine Fun FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18076.m3u8
+#EXTINF:-1 tvg-id="telecinefun.br" tvg-logo="https://i.ibb.co/Mhk4N2D/tc-fun-h265.png" group-title="Canais ⫸ Telecine",Telecine Fun FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113190.m3u8
+#EXTINF:-1 tvg-id="telecinefun.br" tvg-logo="https://i.ibb.co/j4pSBRY/tc-fun-hd.png" group-title="Canais ⫸ Telecine",Telecine Fun HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18077.m3u8
+#EXTINF:-1 tvg-id="telecinefun.br" tvg-logo="https://i.ibb.co/160CXbC/tc-fun-sd.png" group-title="Canais ⫸ Telecine",Telecine Fun SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18078.m3u8
+#EXTINF:-1 tvg-id="telecinepipoca.br" tvg-logo="https://i.ibb.co/T06TKyR/tc-pipoca-fhd.png" group-title="Canais ⫸ Telecine",Telecine Pipoca FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18079.m3u8
+#EXTINF:-1 tvg-id="telecinepipoca.br" tvg-logo="https://i.ibb.co/1LBZkPG/tc-pipoca-h265.png" group-title="Canais ⫸ Telecine",Telecine Pipoca FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113191.m3u8
+#EXTINF:-1 tvg-id="telecinepipoca.br" tvg-logo="https://i.ibb.co/25H15RH/tc-pipoca-hd.png" group-title="Canais ⫸ Telecine",Telecine Pipoca HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18080.m3u8
+#EXTINF:-1 tvg-id="telecinepipoca.br" tvg-logo="https://i.ibb.co/3TdwH2Y/tc-pipoca-sd.png" group-title="Canais ⫸ Telecine",Telecine Pipoca SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18081.m3u8
+#EXTINF:-1 tvg-id="telecinepremium.br" tvg-logo="https://i.ibb.co/3TdwH2Y/tc-pipoca-sd.png" group-title="Canais ⫸ Telecine",Telecine Premium FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18082.m3u8
+#EXTINF:-1 tvg-id="telecinepremium.br" tvg-logo="https://i.ibb.co/q071HP4/tc-premium-h265.png" group-title="Canais ⫸ Telecine",Telecine Premium FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113192.m3u8
+#EXTINF:-1 tvg-id="telecinepremium.br" tvg-logo="https://i.ibb.co/j5H1Tpm/tc-premium-hd.png" group-title="Canais ⫸ Telecine",Telecine Premium HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18083.m3u8
+#EXTINF:-1 tvg-id="telecinepremium.br" tvg-logo="https://i.ibb.co/LdK09c1/tc-premium-sd.png" group-title="Canais ⫸ Telecine",Telecine Premium SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18084.m3u8
+#EXTINF:-1 tvg-id="telecinetouch.br" tvg-logo="https://i.ibb.co/7vVfQh1/tc-touch-fhd.png" group-title="Canais ⫸ Telecine",Telecine Touch FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18085.m3u8
+#EXTINF:-1 tvg-id="telecinetouch.br" tvg-logo="https://i.ibb.co/z7ZzTQ4/tc-touch-h265.png" group-title="Canais ⫸ Telecine",Telecine Touch FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113193.m3u8
+#EXTINF:-1 tvg-id="telecinetouch.br" tvg-logo="https://i.ibb.co/BVL567D/tc-touch-hd.png" group-title="Canais ⫸ Telecine",Telecine Touch HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18086.m3u8
+#EXTINF:-1 tvg-id="telecinetouch.br" tvg-logo="https://i.ibb.co/WHMWKPS/tc-touch-sd.png" group-title="Canais ⫸ Telecine",Telecine Touch SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18087.m3u8
+#EXTINF:-1 tvg-id="tlc.br" tvg-logo="https://i.ibb.co/fN4Pw5G/tlc-fhd.png" group-title="Canais ⫸ Documentarios",TLC FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17860.m3u8
+#EXTINF:-1 tvg-id="tlc.br" tvg-logo="https://i.ibb.co/fN4Pw5G/tlc-fhd.png" group-title="Canais ⫸ Documentarios",TLC FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113224.m3u8
+#EXTINF:-1 tvg-id="tlc.br" tvg-logo="https://i.ibb.co/cyZq6W3/tlc-hd.png" group-title="Canais ⫸ Documentarios",TLC HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17862.m3u8
+#EXTINF:-1 tvg-id="tlc.br" tvg-logo="https://i.ibb.co/PTdHd9n/tlc-sd.png" group-title="Canais ⫸ Documentarios",TLC SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17864.m3u8
+#EXTINF:-1 tvg-id="tnt.br" tvg-logo="https://lh3.googleusercontent.com/-Rz4qPsCBF40/YBxxM1_AcBI/AAAAAAAAJ3c/3k9NkNQF54sX5bDiTtVDhxWgOz7FwioigCLcBGAsYHQ/TNT.png" group-title="Canais ⫸ ESPN & TNT Sports⚽",TNT FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38454.m3u8
+#EXTINF:-1 tvg-id="tnt.br" tvg-logo="https://lh3.googleusercontent.com/-Rz4qPsCBF40/YBxxM1_AcBI/AAAAAAAAJ3c/3k9NkNQF54sX5bDiTtVDhxWgOz7FwioigCLcBGAsYHQ/TNT.png" group-title="Canais ⫸ ESPN & TNT Sports⚽",TNT FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113149.m3u8
+#EXTINF:-1 tvg-id="tnt.br" tvg-logo="https://lh3.googleusercontent.com/-Rz4qPsCBF40/YBxxM1_AcBI/AAAAAAAAJ3c/3k9NkNQF54sX5bDiTtVDhxWgOz7FwioigCLcBGAsYHQ/TNT.png" group-title="Canais ⫸ ESPN & TNT Sports⚽",TNT HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/38453.m3u8
+#EXTINF:-1 tvg-id="tnt.br" tvg-logo="https://lh3.googleusercontent.com/-Rz4qPsCBF40/YBxxM1_AcBI/AAAAAAAAJ3c/3k9NkNQF54sX5bDiTtVDhxWgOz7FwioigCLcBGAsYHQ/TNT.png" group-title="Canais ⫸ ESPN & TNT Sports⚽",TNT SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113099.m3u8
+#EXTINF:-1 tvg-id="tntseries.br" tvg-logo="https://1.bp.blogspot.com/-qEATimLGJfw/YBxY8F6IZUI/AAAAAAAAJzc/k7ssZlCCEy4xubINVVn49CLxhHeP9OLLQCLcBGAsYHQ/s0/TNT%2BSERIES.png" group-title="Canais ⫸ Filmes e Séries",TNT Series FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113162.m3u8
+#EXTINF:-1 tvg-id="tntseries.br" tvg-logo="https://1.bp.blogspot.com/-qEATimLGJfw/YBxY8F6IZUI/AAAAAAAAJzc/k7ssZlCCEy4xubINVVn49CLxhHeP9OLLQCLcBGAsYHQ/s0/TNT%2BSERIES.png" group-title="Canais ⫸ Filmes e Séries",TNT Séries FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17866.m3u8
+#EXTINF:-1 tvg-id="tntseries.br" tvg-logo="https://1.bp.blogspot.com/-qEATimLGJfw/YBxY8F6IZUI/AAAAAAAAJzc/k7ssZlCCEy4xubINVVn49CLxhHeP9OLLQCLcBGAsYHQ/s0/TNT%2BSERIES.png" group-title="Canais ⫸ Filmes e Séries",TNT Séries HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17868.m3u8
+#EXTINF:-1 tvg-id="tntseries.br" tvg-logo="https://1.bp.blogspot.com/-qEATimLGJfw/YBxY8F6IZUI/AAAAAAAAJzc/k7ssZlCCEy4xubINVVn49CLxhHeP9OLLQCLcBGAsYHQ/s0/TNT%2BSERIES.png" group-title="Canais ⫸ Filmes e Séries",TNT Séries SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17870.m3u8
+#EXTINF:-1 tvg-id="tooncast.br" tvg-logo="https://i.ibb.co/2jRb583/FHD.png" group-title="Canais ⫸ Infantil",Tooncast FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113226.m3u8
+#EXTINF:-1 tvg-id="tooncast.br" tvg-logo="https://i.ibb.co/2jRb583/FHD.png" group-title="Canais ⫸ Infantil",Tooncast FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113227.m3u8
+#EXTINF:-1 tvg-id="tooncast.br" tvg-logo="https://i.ibb.co/h8CXKXp/HD.png" group-title="Canais ⫸ Infantil",Tooncast HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113225.m3u8
+#EXTINF:-1 tvg-id="tooncast.br" tvg-logo="https://i.ibb.co/jgHzzwJ/SD.png" group-title="Canais ⫸ Infantil",Tooncast SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18261.m3u8
+#EXTINF:-1 tvg-id="agromais.br" tvg-logo="https://i.ibb.co/vYTjmxK/FHD.png" group-title="Canais ⫸ Documentarios",Travel Box Brazil FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17568.m3u8
+#EXTINF:-1 tvg-id="agromais.br" tvg-logo="https://i.ibb.co/vYTjmxK/FHD.png" group-title="Canais ⫸ Documentarios",Travel Box Brazil FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113179.m3u8
+#EXTINF:-1 tvg-id="agromais.br" tvg-logo="https://i.ibb.co/54DmFtJ/HD.png" group-title="Canais ⫸ Documentarios",Travel Box Brazil HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17570.m3u8
+#EXTINF:-1 tvg-id="agromais.br" tvg-logo="https://imgur.com/vElj7CA.jpeg" group-title="Canais ⫸ Documentarios",Travel Box Brazil SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17572.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/60Kj98W.jpeg" group-title="Canais ⫸ Variedades",TruTV SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/408358.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/qRFbZ5q/TV-APARECIDA-2.png" group-title="Canais ⫸ Religiosos",TV APARECIDA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17937.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO PE (ASA BRANCA) HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113383.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/dmhmLQ4/cultura-hd.png" group-title="Canais ⫸ Variedades",TV Cultura HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410215.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/da/4f/8e/da4f8e42-fcb2-10c3-2d68-43b948636070/source/200x200bb.jpg" group-title="Canais ⫸ Religiosos",TV Evangelizar HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39227.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV GAZETA ALAGOAS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410458.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV GAZETA VITORIA ES FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410465.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/6ea19e674e731e9eef76b96ab954e4b1.png" group-title="Canais ⫸ Religiosos",TV PAI ETERNO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113338.m3u8
+#EXTINF:-1 tvg-id="ratimbum.br" tvg-logo="https://i.ibb.co/pywRtFm/tvratimbum.png" group-title="Canais ⫸ Infantil",TV Ra Tim Bum FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113216.m3u8
+#EXTINF:-1 tvg-id="ratimbum.br" tvg-logo="https://i.ibb.co/dQ2f60z/SD.png" group-title="Canais ⫸ Infantil",TV Rá Tim Bum SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410499.m3u8
+#EXTINF:-1 tvg-id="ratimbum.br" tvg-logo="https://i.ibb.co/f4r9F2g/zoomoo.png" group-title="Canais ⫸ Infantil",TV Rá Tim Bum! FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17550.m3u8
+#EXTINF:-1 tvg-id="ratimbum.br" tvg-logo="https://i.ibb.co/C8YQ6RM/HD.png" group-title="Canais ⫸ Infantil",TV Rá Tim Bum! HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17552.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",TV Santa Cruz Bahia HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113042.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV TEM SOROCABA SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410467.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV TEM SOROCABA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410466.m3u8
+#EXTINF:-1 tvg-id="studiouniversal.br" tvg-logo="https://imgur.com/m731Gw4.jpeg" group-title="Canais ⫸ Filmes e Séries",Universal Studio FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18040.m3u8
+#EXTINF:-1 tvg-id="studiouniversal.br" tvg-logo="https://imgur.com/m731Gw4.jpeg" group-title="Canais ⫸ Filmes e Séries",Universal Studio FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113157.m3u8
+#EXTINF:-1 tvg-id="studiouniversal.br" tvg-logo="https://imgur.com/m731Gw4.jpeg" group-title="Canais ⫸ Filmes e Séries",Universal Studio HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18041.m3u8
+#EXTINF:-1 tvg-id="studiouniversal.br" tvg-logo="https://imgur.com/m731Gw4.jpeg" group-title="Canais ⫸ Filmes e Séries",Universal Studio SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18042.m3u8
+#EXTINF:-1 tvg-id="universal.br" tvg-logo="https://i.ibb.co/jGPb9Hd/universalchannel.png" group-title="Canais ⫸ Filmes e Séries",Universal Channel FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18043.m3u8
+#EXTINF:-1 tvg-id="universal.br" tvg-logo="https://i.ibb.co/jGPb9Hd/universalchannel.png" group-title="Canais ⫸ Filmes e Séries",Universal Channel FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113156.m3u8
+#EXTINF:-1 tvg-id="universal.br" tvg-logo="https://i.ibb.co/jGPb9Hd/universalchannel.png" group-title="Canais ⫸ Filmes e Séries",Universal Channel HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18044.m3u8
+#EXTINF:-1 tvg-id="universal.br" tvg-logo="https://i.ibb.co/jGPb9Hd/universalchannel.png" group-title="Canais ⫸ Filmes e Séries",Universal Channel SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113100.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/1h7qB78.jpeg" group-title="Canais ⫸ Variedades",Viva FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18025.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/1h7qB78.jpeg" group-title="Canais ⫸ Variedades",Viva HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18026.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/1h7qB78.jpeg" group-title="Canais ⫸ Variedades",Viva SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18027.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://lh3.googleusercontent.com/-SZGyc3sbmJY/YBxotFe-jPI/AAAAAAAAJ20/XsMMcm06F2kLuqeqQyM0t-m9gCaTL8eXQCLcBGAsYHQ/WARNER%2BCHANNEL.png" group-title="Canais ⫸ Filmes e Séries",Warner FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/106777.m3u8
+#EXTINF:-1 tvg-id="warnerchannel.br" tvg-logo="https://lh3.googleusercontent.com/-SZGyc3sbmJY/YBxotFe-jPI/AAAAAAAAJ20/XsMMcm06F2kLuqeqQyM0t-m9gCaTL8eXQCLcBGAsYHQ/WARNER%2BCHANNEL.png" group-title="Canais ⫸ Filmes e Séries",Warner FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/113150.m3u8
+#EXTINF:-1 tvg-id="warnerchannel.br" tvg-logo="https://lh3.googleusercontent.com/-SZGyc3sbmJY/YBxotFe-jPI/AAAAAAAAJ20/XsMMcm06F2kLuqeqQyM0t-m9gCaTL8eXQCLcBGAsYHQ/WARNER%2BCHANNEL.png" group-title="Canais ⫸ Filmes e Séries",Warner HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/106776.m3u8
+#EXTINF:-1 tvg-id="warnerchannel.br" tvg-logo="https://lh3.googleusercontent.com/-SZGyc3sbmJY/YBxotFe-jPI/AAAAAAAAJ20/XsMMcm06F2kLuqeqQyM0t-m9gCaTL8eXQCLcBGAsYHQ/WARNER%2BCHANNEL.png" group-title="Canais ⫸ Filmes e Séries",Warner SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/17880.m3u8
+#EXTINF:-1 tvg-id="zoomoo.br" tvg-logo="https://i.ibb.co/CBWw3fL/zoomoo-sd.png" group-title="Canais ⫸ Infantil",ZooMoo SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/433936.m3u8
+#EXTINF:-1 tvg-id="zoomoo.br" tvg-logo="https://i.ibb.co/w4KTRrc/zoomo-kids-hd.png" group-title="Canais ⫸ Infantil",ZooMoo HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/433937.m3u8
+#EXTINF:-1 tvg-id="zoomoo.br" tvg-logo="https://i.ibb.co/1R10gWY/zoomoo-fhd.png" group-title="Canais ⫸ Infantil",ZooMoo FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/433938.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/3cFqtPZ/HD.png" group-title="Canais ⫸ Variedades",Canal do Boi HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/437939.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d8/Canal_Rural_logo_2019.png/revision/latest/scale-to-width-down/250?cb=20210115023530" group-title="Canais ⫸ Variedades",CANAL RURAL HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/437940.m3u8
+#EXTINF:-1 tvg-id="globonews.br" tvg-logo="https://i.ibb.co/pXLs2kF/B4-CC438-E-6-B28-49-A7-989-A-075427-AD39-AA.jpg" group-title="Canais ⫸ Noticias",JOVEM PAN HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/438849.m3u8
+#EXTINF:-1 tvg-id="globonews.br" tvg-logo="https://i.ibb.co/pXLs2kF/B4-CC438-E-6-B28-49-A7-989-A-075427-AD39-AA.jpg" group-title="Canais ⫸ Noticias",JOVEM PAN FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/438850.m3u8
+#EXTINF:-1 tvg-id="globorj.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",Globo RJ HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/440164.m3u8
+#EXTINF:-1 tvg-id="canalbrasil.br" tvg-logo="https://i.ibb.co/X5byZMv/Canal-Brasil-logo.png" group-title="Canais ⫸ Filmes e Séries",CANAL BRASIL SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/442379.m3u8
+#EXTINF:-1 tvg-id="canalbrasil.br" tvg-logo="https://i.ibb.co/X5byZMv/Canal-Brasil-logo.png" group-title="Canais ⫸ Filmes e Séries",CANAL BRASIL HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/442380.m3u8
+#EXTINF:-1 tvg-id="canalbrasil.br" tvg-logo="https://i.ibb.co/X5byZMv/Canal-Brasil-logo.png" group-title="Canais ⫸ Filmes e Séries",CANAL BRASIL FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/442381.m3u8
+#EXTINF:-1 tvg-id="canalbrasil.br" tvg-logo="https://i.ibb.co/X5byZMv/Canal-Brasil-logo.png" group-title="Canais ⫸ Filmes e Séries",CANAL BRASIL FHD H265
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/442382.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO EPTV SÃO CARLOS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/442383.m3u8
+#EXTINF:-1 tvg-id="gloobinho.bt" tvg-logo="https://i.ibb.co/4s6mbjH/SD.png" group-title="Canais ⫸ Infantil",GLOOBINHO SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/442393.m3u8
+#EXTINF:-1 tvg-id="gloobinho.bt" tvg-logo="https://i.ibb.co/6173P27/HD.png" group-title="Canais ⫸ Infantil",GLOOBINHO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/442394.m3u8
+#EXTINF:-1 tvg-id="gloobinho.bt" tvg-logo="https://i.ibb.co/2FT8HPz/FHD.png" group-title="Canais ⫸ Infantil",GLOOBINHO FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/442396.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ZYxT4Nd/dogtv-logo.png" group-title="Canais ⫸ Variedades",DOGTV SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/446615.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ZYxT4Nd/dogtv-logo.png" group-title="Canais ⫸ Variedades",DOGTV HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/446616.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ZYxT4Nd/dogtv-logo.png" group-title="Canais ⫸ Variedades",DOGTV FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/446617.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ZYxT4Nd/dogtv-logo.png" group-title="Canais ⫸ Variedades",DOGTV FHD H265
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/446618.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",RBS CAXIAS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/446619.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/5/5d/Logo_CNT.png/200px-Logo_CNT.png" group-title="Canais ⫸ Variedades",REDE CNT
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/448559.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/k3gtB81.jpg" group-title="Canais ⫸ Variedades",TV Diário
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/448560.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO BELO HORIZONTE FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451621.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO BELO HORIZONTE HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451622.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Centro-Oeste",GLOBO BRASILIA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451623.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Centro-Oeste",GLOBO CENTRO AMERICA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451624.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Centro-Oeste",GLOBO CENTRO AMERICA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451625.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO EPTV CAMPINAS FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451626.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO EPTV CAMPINAS HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451627.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO EPTV RIBEIRAO PRETO FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451628.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO EPTV RIBEIRAO PRETO HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451629.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO EPTV SUL DE MINAS FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451630.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO EPTV SUL DE MINAS HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451631.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO INTER TV ALTO LITORAL FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451632.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO INTER TV ALTO LITORAL HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451633.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO INTER TV CABUGI FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451634.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO INTER TV CABUGI HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451635.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO INTER TV DOS VALES FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451636.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO INTER TV DOS VALES HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451637.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO INTER TV GRANDE MINAS MG FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451638.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO INTER TV GRANDE MINAS MG HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451639.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO NSC BLUMENAU FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451640.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO NSC BLUMENAU HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451641.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO NSC CHAPECO FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451642.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO NSC CHAPECO HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451643.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO NSC CRICIUMA FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451644.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO NSC CRICIUMA HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451645.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO NSC JOINVILLE FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451646.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO NSC JOINVILLE HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451647.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO NSC TV FLORIANOPOLIS FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451648.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO NSC TV FLORIANOPOLIS HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451649.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO RBS PORTO ALEGRE FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451650.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO RBS PORTO ALEGRE HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451651.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO RBS TV CAXIAS DO SUL FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451652.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO RBS TV CAXIAS DO SUL HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451653.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO RBS TV PASSO FUNDO FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451654.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO RBS TV PASSO FUNDO HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451655.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO RBS TV PELOTAS FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451656.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO RBS TV PELOTAS HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451657.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Norte e Noroeste",GLOBO REDE AMAZONICA RONDONIA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451658.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Norte e Noroeste",GLOBO REDE AMAZONICA RONDONIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451659.m3u8
+#EXTINF:-1 tvg-id="globorj.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO RJ FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451660.m3u8
+#EXTINF:-1 tvg-id="globorj.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO RJ HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451661.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO RPC CURITIBA FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451662.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO RPC CURITIBA HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451663.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO RPC FOZ DO IGUACU FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451664.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO RPC FOZ DO IGUACU HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451665.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO RPC MARINGA FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451666.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO RPC MARINGA HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451667.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO RPC PARANAVAI FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451668.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO RPC PARANAVAI HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451669.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO RPC TV PONTA GROSSA FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451670.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO RPC TV PONTA GROSSA HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451671.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV ALAGOAS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451672.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV ALAGOAS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451673.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV BAHIA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451675.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV BAHIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451676.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV DIARIO FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451677.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV DIARIO HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451678.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV FRONTEIRA FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451679.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV FRONTEIRA HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451680.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV GAZETA SUL ES FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451681.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV GAZETA SUL ES HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451682.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV GAZETA VITORIA FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451683.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV GAZETA VITORIA HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451684.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV INTEG. ARAXA FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451685.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV INTEG. ARAXA HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451686.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV INTEG. JUIZ DE FORA FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451687.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV INTEG. JUIZ DE FORA HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451688.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Centro-Oeste",GLOBO TV MORENA FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451690.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Centro-Oeste",GLOBO TV MORENA HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451691.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV NORDESTE FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451692.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV NORDESTE HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451693.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV RIO SUL FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451694.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV RIO SUL HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451695.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV SERRA MAR FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451696.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV SERRA MAR HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451697.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV TEM BAURU FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451698.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV TEM BAURU HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451699.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV TEM SOROCABA FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451700.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV TEM SOROCABA HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451701.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV TRIBUNA SANTOS FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451702.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV TRIBUNA SANTOS HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451703.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV VANG. S.J. CAMPOS FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451704.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV VANG. S.J. CAMPOS HD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451705.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV VANG. TAUBATE FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451706.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV VANG. TAUBATE HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451707.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO VERDES MARES FHD (BR2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451708.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO VERDES MARES HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/451709.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.mitvstatic.com/channels/br_rede-super-hd_m.png" group-title="Canais ⫸ Religiosos",Rede Super
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/454346.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="Canais ⫸ Cine SKY",Cine SKY 6
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/455179.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="Canais ⫸ Cine SKY",Cine SKY 7
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/455180.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="Canais ⫸ Cine SKY",Cine SKY 8
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/455181.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/xKcOGqW.jpeg" group-title="Canais ⫸ Cine SKY",Cine SKY 9
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/455182.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Vj05wmZ/HD.png" group-title="Canais ⫸ Noticias",CNN INTERNACIONAL HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/455183.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/MBQ8Nt4/SD.png" group-title="Canais ⫸ Noticias",CNN INTERNACIONAL SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/455184.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV CLUBE TERESINA SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922580.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV CLUBE TERESINA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922581.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV CLUBE TERESINA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922582.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/yBY3L5M/HD.png" group-title="Canais ⫸ Max & Disney+⚽",HBO MAX 01 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922583.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/yBY3L5M/HD.png" group-title="Canais ⫸ Max & Disney+⚽",HBO MAX 02 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922584.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/yBY3L5M/HD.png" group-title="Canais ⫸ Max & Disney+⚽",HBO MAX 03 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922585.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/yBY3L5M/HD.png" group-title="Canais ⫸ Max & Disney+⚽",HBO MAX 04 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922586.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/yBY3L5M/HD.png" group-title="Canais ⫸ Max & Disney+⚽",HBO MAX 05 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922587.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/yBY3L5M/HD.png" group-title="Canais ⫸ Max & Disney+⚽",HBO MAX 06 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922588.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-IUH_2Xew5nw/YBxY1cVweDI/AAAAAAAAJxo/A8Zn3MHfidUC93kZR4zybcs9PHVD-1LvwCLcBGAsYHQ/s0/DANZ.png" group-title="Canais ⫸ Prime VIDEO e DAZN⚽",DAZN 1 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922589.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-IUH_2Xew5nw/YBxY1cVweDI/AAAAAAAAJxo/A8Zn3MHfidUC93kZR4zybcs9PHVD-1LvwCLcBGAsYHQ/s0/DANZ.png" group-title="Canais ⫸ Prime VIDEO e DAZN⚽",DAZN 2 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922590.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-IUH_2Xew5nw/YBxY1cVweDI/AAAAAAAAJxo/A8Zn3MHfidUC93kZR4zybcs9PHVD-1LvwCLcBGAsYHQ/s0/DANZ.png" group-title="Canais ⫸ Prime VIDEO e DAZN⚽",DAZN 3 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922591.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-IUH_2Xew5nw/YBxY1cVweDI/AAAAAAAAJxo/A8Zn3MHfidUC93kZR4zybcs9PHVD-1LvwCLcBGAsYHQ/s0/DANZ.png" group-title="Canais ⫸ Prime VIDEO e DAZN⚽",DAZN 04
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922592.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="http://trenduhd.xyz/images/EXCLUSIVOS/Conmebol.png" group-title="Canais ⫸ PPV Esportes 1⚽",CONMEBOL TV 1 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922608.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="http://trenduhd.xyz/images/EXCLUSIVOS/Conmebol.png" group-title="Canais ⫸ PPV Esportes 1⚽",CONMEBOL TV 3 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922610.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="http://trenduhd.xyz/images/EXCLUSIVOS/Conmebol.png" group-title="Canais ⫸ PPV Esportes 1⚽",CONMEBOL TV 4 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922611.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/yBY3L5M/HD.png" group-title="Canais ⫸ Max & Disney+⚽",HBO MAX 07 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922612.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/yBY3L5M/HD.png" group-title="Canais ⫸ Max & Disney+⚽",HBO MAX 08 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922613.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/4P29Gdy/HD.png" group-title="Canais ⫸ Max & Disney+⚽",DISNEY+ 01
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922614.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/4P29Gdy/HD.png" group-title="Canais ⫸ Max & Disney+⚽",DISNEY+ 02
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922615.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/4P29Gdy/HD.png" group-title="Canais ⫸ Max & Disney+⚽",DISNEY+ 03
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922616.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/4P29Gdy/HD.png" group-title="Canais ⫸ Max & Disney+⚽",DISNEY+ 04
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922617.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/4P29Gdy/HD.png" group-title="Canais ⫸ Max & Disney+⚽",DISNEY+ 05
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922618.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/4P29Gdy/HD.png" group-title="Canais ⫸ Max & Disney+⚽",DISNEY+ 06
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922619.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://tvnsports-assets.s3.sa-east-1.amazonaws.com/App/Channel/000/000/028/pwa_logo/120/tvn.png" group-title="Canais ⫸ PPV Esportes 1⚽",BRASILEIRÃO SERIE C (JOGO 3)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922620.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://tvnsports-assets.s3.sa-east-1.amazonaws.com/App/Channel/000/000/028/pwa_logo/120/tvn.png" group-title="Canais ⫸ PPV Esportes 1⚽",BRASILEIRÃO SERIE C (JOGO 2)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922621.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://tvnsports-assets.s3.sa-east-1.amazonaws.com/App/Channel/000/000/028/pwa_logo/120/tvn.png" group-title="Canais ⫸ PPV Esportes 1⚽",BRASILEIRÃO SERIE C (JOGO 1)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922622.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logospng.org/download/prime-video/logo-prime-video-512.png" group-title="Canais ⫸ Prime VIDEO e DAZN⚽",PRIME VIDEO JOGO 4
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922623.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logospng.org/download/prime-video/logo-prime-video-512.png" group-title="Canais ⫸ Prime VIDEO e DAZN⚽",PRIME VIDEO JOGO 3
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922624.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logospng.org/download/prime-video/logo-prime-video-512.png" group-title="Canais ⫸ Prime VIDEO e DAZN⚽",PRIME VIDEO JOGO 2
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922625.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logospng.org/download/prime-video/logo-prime-video-512.png" group-title="Canais ⫸ Prime VIDEO e DAZN⚽",PRIME VIDEO JOGO 1
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922626.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://ligafutsal.com.br/wp-content/uploads/2016/06/logo_antigo_ligafutsal-1.png" group-title="Canais ⫸ PPV Esportes 1⚽",LIGA FUTSAL HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922628.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logodownload.org/wp-content/uploads/2016/11/nba-logo-1.png" group-title="Canais ⫸ PPV NBA League Pass",NBA LEAGUE PASS 01 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922629.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logodownload.org/wp-content/uploads/2016/11/nba-logo-1.png" group-title="Canais ⫸ PPV NBA League Pass",NBA LEAGUE PASS 02 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922630.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logodownload.org/wp-content/uploads/2016/11/nba-logo-1.png" group-title="Canais ⫸ PPV NBA League Pass",NBA LEAGUE PASS 03 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922631.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logodownload.org/wp-content/uploads/2016/11/nba-logo-1.png" group-title="Canais ⫸ PPV NBA League Pass",NBA LEAGUE PASS 04 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922632.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logodownload.org/wp-content/uploads/2016/11/nba-logo-1.png" group-title="Canais ⫸ PPV NBA League Pass",NBA LEAGUE PASS 05 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922633.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logodownload.org/wp-content/uploads/2016/11/nba-logo-1.png" group-title="Canais ⫸ PPV NBA League Pass",NBA LEAGUE PASS 06 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922634.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logodownload.org/wp-content/uploads/2016/11/nba-logo-1.png" group-title="Canais ⫸ PPV NBA League Pass",NBA LEAGUE PASS 07 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922635.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://theme.zdassets.com/theme_assets/11249333/709015f0bed202642d4f719782ccfe4f4f39718f.png" group-title="Canais ⫸ PPV Esportes 1⚽",FURACÃO TV HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/922640.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV MIRANTE COCAIS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/993830.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV MIRANTE COCAIS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/993831.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV MIRANTE COCAIS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/993832.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV MIRANTE SAO LUIS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/993833.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV MIRANTE SAO LUIS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/993834.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV MIRANTE SAO LUIS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/993835.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV CABO BRANCO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/993836.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV CABO BRANCO FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/993837.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Rede_21_logo.svg/1200px-Rede_21_logo.svg.png" group-title="Canais ⫸ Religiosos",REDE 21 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/993838.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO RBS TV SANTA MARIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1093700.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO SERGIPE HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1093702.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/NHK_World.svg/200px-NHK_World.svg.png" group-title="Canais ⫸ Noticias",NHK WORLD SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1100398.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/NHK_World.svg/200px-NHK_World.svg.png" group-title="Canais ⫸ Noticias",NHK WORLD HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1100399.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/D5JFc10/tcm.png" group-title="Canais ⫸ Variedades",TCM FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1101749.m3u8
+#EXTINF:-1 tvg-id="globosp.br" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ UHD 4K",Globo 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107712.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://lh3.googleusercontent.com/-Qk6TaQeYOto/YG2ok13zN0I/AAAAAAAAKME/H4vgg5e97wk5lEOOic2u3lG8nDWTUKFpACLcBGAsYHQ/BAND%2B4K.png" group-title="Canais ⫸ UHD 4K",Band 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107713.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://lh3.googleusercontent.com/-_75vOioAs8U/YG2oks7oxGI/AAAAAAAAKMI/bRsr9OtVQiEAAu_vPetSDZdUxzbWVK88QCLcBGAsYHQ/SBT%2B4K%2B.png" group-title="Canais ⫸ UHD 4K",SBT 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107714.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/DDn35v7/Novo-rederecord.png" group-title="Canais ⫸ UHD 4K",Record 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107715.m3u8
+#EXTINF:-1 tvg-id="redetv.br" tvg-logo="https://lh3.googleusercontent.com/-cVXLh36htco/YG2ofCQfsOI/AAAAAAAAKLY/yey6pMgPgh8427E3wIthZvgAi90R0l6-wCLcBGAsYHQ/REDETV%2B4K.png" group-title="Canais ⫸ UHD 4K",REDETV 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107716.m3u8
+#EXTINF:-1 tvg-id="multishow.br" tvg-logo="https://lh3.googleusercontent.com/-pE1W22zfcPA/YG2oboTpHiI/AAAAAAAAKK4/TbloTY4Zr_E61qVaPVYPLCcD7KQStWyBQCLcBGAsYHQ/MULTISHOW%2B4K.png" group-title="Canais ⫸ UHD 4K",Multishow 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107717.m3u8
+#EXTINF:-1 tvg-id="space.br" tvg-logo="https://lh3.googleusercontent.com/-XgsZWFjysXk/YG2oioF-ohI/AAAAAAAAKL0/nhzSUpjnJn4ztx1Eh38Eac664kOF6rU_gCLcBGAsYHQ/SPACE%2B4K.png" group-title="Canais ⫸ UHD 4K",Space 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107718.m3u8
+#EXTINF:-1 tvg-id="sportv.br" tvg-logo="https://lh3.googleusercontent.com/-Zb5Jg9iGj-4/YG2obFDviQI/AAAAAAAAKKs/Ycy5WeWqmocD5ilbECPvPbuYwkmEd3nvgCLcBGAsYHQ/SPORTV%2B4K.png" group-title="Canais ⫸ UHD 4K",SporTV 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107719.m3u8
+#EXTINF:-1 tvg-id="premiereclubes.br" tvg-logo="https://i.ibb.co/xMFbB83/premierclubes.png" group-title="Canais ⫸ UHD 4K",Premiere Clubes 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107720.m3u8
+#EXTINF:-1 tvg-id="hbo.br" tvg-logo="https://lh3.googleusercontent.com/-VFqo5Tp6WTk/YG2oeoG1amI/AAAAAAAAKLU/wSTuNZrs93gIAwKOTQ1rj8CqfxsiIWu5wCLcBGAsYHQ/HBO%2B4K.png" group-title="Canais ⫸ UHD 4K",HBO 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107721.m3u8
+#EXTINF:-1 tvg-id="hboxtreme.br" tvg-logo="https://lh3.googleusercontent.com/-PFj7H96l-A8/YG2ofgBC2RI/AAAAAAAAKLc/jMOWiydYN-YvQA5x_5QI_RgIi_jcn_U6gCLcBGAsYHQ/HBO%2BXTREME%2B4K.png" group-title="Canais ⫸ UHD 4K",HBO XTREME 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107722.m3u8
+#EXTINF:-1 tvg-id="megapix.br" tvg-logo="https://lh3.googleusercontent.com/-8vyaXVOaBl4/YG2ocZK1wtI/AAAAAAAAKLA/NQpntHhHctkThH1La-Yj2lGWw55m2Er2QCLcBGAsYHQ/MEGA%2BPIX%2B4K.png" group-title="Canais ⫸ UHD 4K",Megapix 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107723.m3u8
+#EXTINF:-1 tvg-id="telecinepipoca.br" tvg-logo="https://i.ibb.co/d5TGjz6/tcpipoca.png" group-title="Canais ⫸ UHD 4K",TELECINE PIPOCA 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107725.m3u8
+#EXTINF:-1 tvg-id="telecinepremium.br" tvg-logo="https://i.ibb.co/ZhMZT0D/tcpremium.png" group-title="Canais ⫸ UHD 4K",Telecine Premium 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107726.m3u8
+#EXTINF:-1 tvg-id="tnt.br" tvg-logo="https://lh3.googleusercontent.com/-H-z2NjsWbQw/YG2oi-718FI/AAAAAAAAKL4/7E0XBCST8rUe1cPPzJlJ-L0swZd7-R6DwCLcBGAsYHQ/TNT%2B4K.png" group-title="Canais ⫸ UHD 4K",TNT 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107727.m3u8
+#EXTINF:-1 tvg-id="tntseries.br" tvg-logo="https://i.ibb.co/dJpppPg/tntseries.png" group-title="Canais ⫸ UHD 4K",TNT Series 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107728.m3u8
+#EXTINF:-1 tvg-id="animalplanet.br" tvg-logo="https://lh3.googleusercontent.com/-es1gCmIF2I0/YG2obFZhaOI/AAAAAAAAKKg/BET9SU-3tcUvX7VtNyuw6ypkS5Ho1kbSQCLcBGAsYHQ/ANIMAL%2BPLANET%2B4K.png" group-title="Canais ⫸ UHD 4K",Animal Planet 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107729.m3u8
+#EXTINF:-1 tvg-id="discoverchannel.br" tvg-logo="https://i.ibb.co/jRYt1XQ/discovery-channel.png" group-title="Canais ⫸ UHD 4K",Discovery Channel 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107730.m3u8
+#EXTINF:-1 tvg-id="cartoonnetwork.br" tvg-logo="https://i.ibb.co/XWMmzdr/cartoonnetwork.png" group-title="Canais ⫸ UHD 4K",Cartoon Network 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107732.m3u8
+#EXTINF:-1 tvg-id="combate.br" tvg-logo="https://i.ibb.co/ww9S09p/combate.png" group-title="Canais ⫸ UHD 4K",Combate 4K
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107733.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/TMHTdtf/SD.png" group-title="Canais ⫸ Rede Record",RECORD SP SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108499.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/TMHTdtf/SD.png" group-title="Canais ⫸ Rede Record",RECORD BRASILIA SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108500.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/TMHTdtf/SD.png" group-title="Canais ⫸ Rede Record",RECORD GOIAS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108501.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/TMHTdtf/SD.png" group-title="Canais ⫸ Rede Record",RECORD MANAUS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108502.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD TV MINAS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108503.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD RJ HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108520.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD SP HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108521.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD TV BAHIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108522.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD TV BRASILIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108523.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD TV CAMPINAS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108524.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/TMHTdtf/SD.png" group-title="Canais ⫸ Rede Record",RECORD RJ SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108525.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/NtGThyK/FHD.png" group-title="Canais ⫸ Rede Record",RECORD TV SP FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108530.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/NtGThyK/FHD.png" group-title="Canais ⫸ Rede Record",RECORD TV CAMPINAS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108531.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/NtGThyK/FHD.png" group-title="Canais ⫸ Rede Record",RECORD TV GOIAS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108532.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/NtGThyK/FHD.png" group-title="Canais ⫸ Rede Record",RECORD TV MINAS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108533.m3u8
+#EXTINF:-1 tvg-id="recordtvbrasília.br" tvg-logo="https://i.ibb.co/NtGThyK/FHD.png" group-title="Canais ⫸ Rede Record",RECORD TV NEWS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108534.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/Ctbtf7T/SD.png" group-title="Canais ⫸ Rede SBT",SBT SP SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108536.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/Ctbtf7T/SD.png" group-title="Canais ⫸ Rede SBT",SBT RJ HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108537.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/Ctbtf7T/SD.png" group-title="Canais ⫸ Rede SBT",SBT TV JORNAL RECIFE SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108539.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT SERRA DOURADA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108542.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/Ctbtf7T/SD.png" group-title="Canais ⫸ Rede SBT",SBT VTV CAMPINAS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108543.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT TV SP HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108544.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT TV RJ HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108545.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT TV CAMPINAS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108546.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT TV ALTEROSA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108548.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT TV RS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108549.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT TV BRASILIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108550.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT TV SERRA DOURADA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108551.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT TV ARATU BAHIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108552.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT JORNAL (PE) HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108555.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/2jHYmRF/FHD.png" group-title="Canais ⫸ Rede SBT",SBT TV SP FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108556.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/2jHYmRF/FHD.png" group-title="Canais ⫸ Rede SBT",SBT TV RJ FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108557.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/2jHYmRF/FHD.png" group-title="Canais ⫸ Rede SBT",SBT TV RBS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108559.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/2jHYmRF/FHD.png" group-title="Canais ⫸ Rede SBT",SBT TV ALTEROSA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108560.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/2jHYmRF/FHD.png" group-title="Canais ⫸ Rede SBT",SBT TV CAMPINAS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108563.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT PR HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108564.m3u8
+#EXTINF:-1 tvg-id="sbt.br" tvg-logo="https://i.ibb.co/2jHYmRF/FHD.png" group-title="Canais ⫸ Rede SBT",SBT TV SERRA DOURADA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108565.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/27ttRjw/SD.png" group-title="Canais ⫸ Rede Band",BAND TV SP SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108566.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/27ttRjw/SD.png" group-title="Canais ⫸ Rede Band",BAND TV CAMPINAS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108567.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/27ttRjw/SD.png" group-title="Canais ⫸ Rede Band",BAND TV RJ SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108568.m3u8
+#EXTINF:-1 tvg-id="bandnews.br" tvg-logo="https://i.ibb.co/zPfVVB6/SD.png" group-title="Canais ⫸ Rede Band",BAND TV NEWS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108569.m3u8
+#EXTINF:-1 tvg-id="bandsports.br" tvg-logo="https://i.ibb.co/27ttRjw/SD.png" group-title="Canais ⫸ Rede Band",BAND SPORTS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108570.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/RD2DkLz/HD.png" group-title="Canais ⫸ Rede Band",BAND TV SP HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108571.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/RD2DkLz/HD.png" group-title="Canais ⫸ Rede Band",BAND TV RJ HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108572.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/RD2DkLz/HD.png" group-title="Canais ⫸ Rede Band",BAND TV RS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108573.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/RD2DkLz/HD.png" group-title="Canais ⫸ Rede Band",BAND TV GOIANIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108576.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/RD2DkLz/HD.png" group-title="Canais ⫸ Rede Band",BAND TV MINAS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108577.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/RD2DkLz/HD.png" group-title="Canais ⫸ Rede Band",BAND TV CAMPINAS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108578.m3u8
+#EXTINF:-1 tvg-id="bandsports.br" tvg-logo="https://i.ibb.co/RD2DkLz/HD.png" group-title="Canais ⫸ Rede Band",BAND TV SPORTS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108579.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/Jpnc0yT/FHD.png" group-title="Canais ⫸ Rede Band",BAND TV SP FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108580.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/Jpnc0yT/FHD.png" group-title="Canais ⫸ Rede Band",BAND TV CAMPINAS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108581.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/Jpnc0yT/FHD.png" group-title="Canais ⫸ Rede Band",BAND TV RJ FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108582.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/Jpnc0yT/FHD.png" group-title="Canais ⫸ Rede Band",BAND TV RS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108583.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/Jpnc0yT/FHD.png" group-title="Canais ⫸ Rede Band",BAND TV PARANA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108584.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/Jpnc0yT/FHD.png" group-title="Canais ⫸ Rede Band",BAND TV GOIANIA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108586.m3u8
+#EXTINF:-1 tvg-id="band.br" tvg-logo="https://i.ibb.co/Jpnc0yT/FHD.png" group-title="Canais ⫸ Rede Band",BAND TV MINAS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108587.m3u8
+#EXTINF:-1 tvg-id="bandsports.br" tvg-logo="https://i.ibb.co/Jpnc0yT/FHD.png" group-title="Canais ⫸ Rede Band",BAND TV SPORTS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108588.m3u8
+#EXTINF:-1 tvg-id="bandnews.br" tvg-logo="https://i.ibb.co/MhQC5p6/FHD.png" group-title="Canais ⫸ Rede Band",BAND TV NEWS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108589.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/lAnRV6U.jpeg" group-title="Canais ⫸ PPV Esportes 1⚽",LALIGA TV (PPV)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108705.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Canais ⫸ PPV Esportes 1⚽",BUNDESLIGA 2 SD (PPV)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108709.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Canais ⫸ PPV Esportes 1⚽",BUNDESLIGA 8 HD (PPV)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108716.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="Canais ⫸ PPV Esportes 1⚽",NORDESTE FC 01
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108725.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="Canais ⫸ PPV Esportes 1⚽",NORDESTE FC 02
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108726.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="Canais ⫸ PPV Esportes 1⚽",NORDESTE FC 03
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108727.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="Canais ⫸ PPV Esportes 1⚽",NORDESTE FC 04
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108728.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/2as2rAn.png" group-title="Canais ⫸ PPV Esportes 1⚽",NORDESTE FC 05
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108729.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/IdjwIK4.jpeg" group-title="Canais ⫸ PPV Estaduais 2025⚽",SportyNet 1
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109256.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/IdjwIK4.jpeg" group-title="Canais ⫸ PPV Estaduais 2025⚽",SportyNet 2
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109257.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/IdjwIK4.jpeg" group-title="Canais ⫸ PPV Estaduais 2025⚽",SportyNet 3
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109258.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/IdjwIK4.jpeg" group-title="Canais ⫸ PPV Estaduais 2025⚽",SportyNet 4
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109259.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT TV HD PIAUI
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109281.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT TV HD RN
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109283.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/8kx9aER.jpeg" group-title="Canais ⫸ Variedades",CHDTV HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109285.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Jpnc0yT/FHD.png" group-title="Canais ⫸ Rede Band",BAND RJ FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109293.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/RD2DkLz/HD.png" group-title="Canais ⫸ Rede Band",BAND RJ HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109301.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD SERGIPE HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1110139.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/c2RFtz5/SD.png" group-title="Canais ⫸ Variedades",MODO VIAGEM SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1113536.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/vVSdTMn/HD.png" group-title="Canais ⫸ Variedades",MODO VIAGEM HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1113537.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/f8q2fNg/H265.png" group-title="Canais ⫸ Variedades",MODO VIAGEM FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1113538.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/f8q2fNg/H265.png" group-title="Canais ⫸ Variedades",MODO VIAGEM FHD H265
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1113539.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png" group-title="Canais ⫸ Paramount+⚽",CONMEBOL PARAMOUNT+ 1 FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1113540.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png" group-title="Canais ⫸ Paramount+⚽",CONMEBOL PARAMOUNT+ 2 FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1113541.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png" group-title="Canais ⫸ Paramount+⚽",CONMEBOL PARAMOUNT+ 3 FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1113542.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png" group-title="Canais ⫸ Paramount+⚽",CONMEBOL PARAMOUNT+ 4 FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1113543.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/mQC6j1N.jpeg" group-title="Canais ⫸ PPV Cazé⚽",CAZÉ TV 01
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1114732.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/sA5D1sh.png" group-title="Canais ⫸ Pluto TV",Guia de Canais
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378711.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/sA5D1sh.png" group-title="Canais ⫸ Pluto TV",Naruto 24h
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378712.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/sA5D1sh.png" group-title="Canais ⫸ Pluto TV",Pluto TV Anime
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378713.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/sA5D1sh.png" group-title="Canais ⫸ Pluto TV",Cine Comédia
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378714.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/sA5D1sh.png" group-title="Canais ⫸ Pluto TV",Cine Drama
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378715.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/sA5D1sh.png" group-title="Canais ⫸ Pluto TV",Cine Romance
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378716.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/sA5D1sh.png" group-title="Canais ⫸ Pluto TV",Cine Sucessos
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378717.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/sA5D1sh.png" group-title="Canais ⫸ Pluto TV",Filmes Ação
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378718.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/sA5D1sh.png" group-title="Canais ⫸ Pluto TV",Filmes Suspense
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378719.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/wFJ1qL1c/trace-Brazuca-fhd.png" group-title="Canais ⫸ Música",Trace Brazuca FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378730.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/DkjZCLq/trace-Brazuca.png" group-title="Canais ⫸ Música",Trace Brazuca HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378731.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagizer.imageshack.com/v2/100x75q90/923/Os36JR.png" group-title="Canais ⫸ Música",Trace Brazuca SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378732.m3u8
+#EXTINF:-1 tvg-id="bis.br" tvg-logo="https://i.ibb.co/pw6bkvY/FHD.png" group-title="Canais ⫸ Música",BIS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378733.m3u8
+#EXTINF:-1 tvg-id="bis.br" tvg-logo="https://i.ibb.co/gWkSwYP/HD.png" group-title="Canais ⫸ Música",BIS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378734.m3u8
+#EXTINF:-1 tvg-id="bis.br" tvg-logo="https://i.ibb.co/89G4MkX/SD.png" group-title="Canais ⫸ Música",BIS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378735.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagizer.imageshack.com/img924/6991/yrTRb5.png" group-title="Canais ⫸ Música",Music Box Brazil FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378745.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/BC4cvrt/HD.png" group-title="Canais ⫸ Música",Music Box Brazil HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378746.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagizer.imageshack.com/img924/6991/yrTRb5.png" group-title="Canais ⫸ Música",Music Box Brazil SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378747.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/TX1TCXs.jpeg" group-title="Canais ⫸ Música",MusicTop
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378748.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV OESTE BAHIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1527828.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/S0ophsV.jpg" group-title="Canais ⫸ Religiosos",Universo TV HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1537501.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://img-cdn.curl.pk/channels_icon/19948983151.png" group-title="Canais ⫸ PPV NFL Now",US: NFL Network HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583666.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://img-cdn.curl.pk/channels_icon/68273553631.png" group-title="Canais ⫸ PPV NFL Now",US: NFL NOW HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583667.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://img-cdn.curl.pk/channels_icon/78675618051.png" group-title="Canais ⫸ PPV NFL Now",US: NFL Network 1 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583673.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-" group-title="Canais ⫸ PPV UFC Fight Pass",UFC FIGHT PASS
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1620234.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-" group-title="Canais ⫸ PPV UFC Fight Pass",UFC FIGHT PASS 2
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1738972.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-" group-title="Canais ⫸ PPV UFC Fight Pass",UFC FIGHT PASS 3
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1738973.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/89902ad1c93745ba04306321089fd39d.webp" group-title="Canais | USA Documentarios",Love Nature HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1772804.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logodownload.org/wp-content/uploads/2016/11/nba-logo-1.png" group-title="Canais ⫸ PPV NBA League Pass",NBA LEAGUE PASS 08 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1781253.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logodownload.org/wp-content/uploads/2016/11/nba-logo-1.png" group-title="Canais ⫸ PPV NBA League Pass",NBA LEAGUE PASS 10 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1781255.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.mitvstatic.com/channels/br_agromais-hd_m.png" group-title="Canais ⫸ Abertos",AGROMAIS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783953.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.mitvstatic.com/channels/br_agromais-hd_m.png" group-title="Canais ⫸ Abertos",AGROMAIS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783954.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.mitvstatic.com/channels/br_agromais-hd_m.png" group-title="Canais ⫸ Abertos",AGROMAIS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783955.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://lh3.googleusercontent.com/-DheWJ_pUPiQ/YB1DqDzkh1I/AAAAAAAAJ5I/kttnnjEOomAcHHC-b4xquxHeCWZ3zqW4gCLcBGAsYHQ/TV%2BBRASIL%2BRE.png" group-title="Canais ⫸ Abertos",TV BRASIL FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783956.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://lh3.googleusercontent.com/-DheWJ_pUPiQ/YB1DqDzkh1I/AAAAAAAAJ5I/kttnnjEOomAcHHC-b4xquxHeCWZ3zqW4gCLcBGAsYHQ/TV%2BBRASIL%2BRE.png" group-title="Canais ⫸ Abertos",TV BRASIL HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783957.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-OwB7L5cQnyc/YBxY5ZgwPnI/AAAAAAAAJy0/1D_T7J0H7_cln2ZUTlhwSVDHG92dUdEHwCLcBGAsYHQ/s0/REDE%2BTV.png" group-title="Canais ⫸ Abertos",TV PAMPA RS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783958.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1e/Logotipo_da_TV_Pampa_%282021%29.png" group-title="Canais ⫸ Abertos",TV PAMPA RS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783959.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://4.bp.blogspot.com/-b8D2NrA1s2c/XuaMBfQ2_DI/AAAAAAAAGTo/0RWS41wGtLUS_PQON9oJkv55C7h5SEHtwCK4BGAYYCw/s1600/TV%2BBRASIL.png" group-title="Canais ⫸ Abertos",TV BRASIL SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783960.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-JZGBv9SHgQE/YBxY0WMdxcI/AAAAAAAAJxc/iOadVf2hblYte8kXjT-X1iyDGKbBuV0DwCLcBGAsYHQ/s0/CULTURA.png" group-title="Canais ⫸ Abertos",TV CULTURA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783961.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-JZGBv9SHgQE/YBxY0WMdxcI/AAAAAAAAJxc/iOadVf2hblYte8kXjT-X1iyDGKbBuV0DwCLcBGAsYHQ/s0/CULTURA.png" group-title="Canais ⫸ Abertos",TV CULTURA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783962.m3u8
+#EXTINF:-1 tvg-id="cultura.br" tvg-logo="https://1.bp.blogspot.com/-JZGBv9SHgQE/YBxY0WMdxcI/AAAAAAAAJxc/iOadVf2hblYte8kXjT-X1iyDGKbBuV0DwCLcBGAsYHQ/s0/CULTURA.png" group-title="Canais ⫸ Abertos",TV CULTURA SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783963.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://4.bp.blogspot.com/-pxizaydz0KU/XuaBRdLGHbI/AAAAAAAAGTQ/ffLhCGhhPKgTtVrzNX731VcYlpgvo4bmQCK4BGAYYCw/s1600/REDE%2BTV.png" group-title="Canais ⫸ Abertos",REDE TV FHD (H265)
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783964.m3u8
+#EXTINF:-1 tvg-id="redetv.br" tvg-logo="https://4.bp.blogspot.com/-pxizaydz0KU/XuaBRdLGHbI/AAAAAAAAGTQ/ffLhCGhhPKgTtVrzNX731VcYlpgvo4bmQCK4BGAYYCw/s1600/REDE%2BTV.png" group-title="Canais ⫸ Abertos",REDE TV FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783965.m3u8
+#EXTINF:-1 tvg-id="redetv.br" tvg-logo="https://4.bp.blogspot.com/-pxizaydz0KU/XuaBRdLGHbI/AAAAAAAAGTQ/ffLhCGhhPKgTtVrzNX731VcYlpgvo4bmQCK4BGAYYCw/s1600/REDE%2BTV.png" group-title="Canais ⫸ Abertos",REDE TV HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783966.m3u8
+#EXTINF:-1 tvg-id="redetv.br" tvg-logo="https://4.bp.blogspot.com/-pxizaydz0KU/XuaBRdLGHbI/AAAAAAAAGTQ/ffLhCGhhPKgTtVrzNX731VcYlpgvo4bmQCK4BGAYYCw/s1600/REDE%2BTV.png" group-title="Canais ⫸ Abertos",REDE TV SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783967.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://1.bp.blogspot.com/-V9_vn_7Znh4/YBxY10r3GdI/AAAAAAAAJx0/cWs8X2rtZV8g9Wm8GjmzB1oA3rhXUHNkQCLcBGAsYHQ/s0/FUTURA.png" group-title="Canais ⫸ Abertos",FUTURA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783968.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="http://021stream.xyz:80/images/caf73dcf9368598fef8c1480e946b5db.png" group-title="Canais ⫸ Abertos",FUTURA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783969.m3u8
+#EXTINF:-1 tvg-id="futura.br" tvg-logo="https://1.bp.blogspot.com/-V9_vn_7Znh4/YBxY10r3GdI/AAAAAAAAJx0/cWs8X2rtZV8g9Wm8GjmzB1oA3rhXUHNkQCLcBGAsYHQ/s0/FUTURA.png" group-title="Canais ⫸ Abertos",FUTURA SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783970.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="http://dns.ulttv.xyz/i/cancaonova.png" group-title="Canais ⫸ Abertos",CANCAO NOVA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783971.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="http://dns.ulttv.xyz/i/cancaonova.png" group-title="Canais ⫸ Abertos",CANCAO NOVA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783972.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="http://dns.ulttv.xyz/i/cancaonova.png" group-title="Canais ⫸ Abertos",CANCAO NOVA SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783973.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d8/Canal_Rural_logo_2019.png/revision/latest/scale-to-width-down/250?cb=20210115023530" group-title="Canais ⫸ Abertos",CANAL RURAL SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783974.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Fs70Gph/Logo-Canal-do-Boi.png" group-title="Canais ⫸ Abertos",CANAL DO BOI FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783975.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Fs70Gph/Logo-Canal-do-Boi.png" group-title="Canais ⫸ Abertos",CANAL DO BOI HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783976.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Fs70Gph/Logo-Canal-do-Boi.png" group-title="Canais ⫸ Abertos",CANAL DO BOI SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783977.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logodownload.org/wp-content/uploads/2016/11/nba-logo-1.png" group-title="Canais ⫸ PPV NBA League Pass",NBA LEAGUE PASS 09 HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783978.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/mQC6j1N.jpeg" group-title="Canais ⫸ PPV Cazé⚽",CAZÉ TV 02
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1786048.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Norte e Noroeste",GLOBO INTERTV PLANICIE HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1792460.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/SwnJ2p9/SD.png" group-title="Canais ⫸ Globo Norte e Noroeste",GLOBO INTERTV PLANICIE SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1792461.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Centro-Oeste",GLOBO TV ANHANGUERA ARAGUAINA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1794706.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Centro-Oeste",GLOBO TV ANHANGUERA ARAGUAINA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1794711.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Centro-Oeste",GLOBO ANHANGUERA CATALAO FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1794730.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Centro-Oeste",GLOBO ANHANGUERA CATALAO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1794731.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Centro-Oeste",GLOBO TV ANHANGUERA GOIANIA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1794734.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Centro-Oeste",GLOBO TV ANHANGUERA GOIANIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1794735.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/akSLwHs.png" group-title="Canais ⫸ Abertos",TV GAZETA SP FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1796220.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/akSLwHs.png" group-title="Canais ⫸ Abertos",TV GAZETA SP HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1796221.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD TV TROPICAL HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1826085.m3u8
+#EXTINF:-1 tvg-id="discoverykids.br" tvg-logo="https://i.ibb.co/0KGGk8D/disc-kids-1.png" group-title="Canais ⫸ Infantil",Discovery Kids SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/410500.m3u8
+#EXTINF:-1 tvg-id="discoveryhomehealth.br" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMrqgFMNndCo3e_wxXFqINrI6oarXd3QWcNLrooE5cictkJDe2km-MIJRrcE-ELhUER7A&usqp=CAU" group-title="Canais ⫸ Variedades",DISCOVERY H&H SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828807.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMrqgFMNndCo3e_wxXFqINrI6oarXd3QWcNLrooE5cictkJDe2km-MIJRrcE-ELhUER7A&usqp=CAU" group-title="Canais ⫸ Variedades",DISCOVERY H&H HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828806.m3u8
+#EXTINF:-1 tvg-id="discoveryhomehealth.br" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMrqgFMNndCo3e_wxXFqINrI6oarXd3QWcNLrooE5cictkJDe2km-MIJRrcE-ELhUER7A&usqp=CAU" group-title="Canais ⫸ Variedades",DISCOVERY H&H FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828805.m3u8
+#EXTINF:-1 tvg-id="discoveryhomehealth.br" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMrqgFMNndCo3e_wxXFqINrI6oarXd3QWcNLrooE5cictkJDe2km-MIJRrcE-ELhUER7A&usqp=CAU" group-title="Canais ⫸ Variedades",DISCOVERY H&H FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828804.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/HHV2L4t/SD.png" group-title="Canais ⫸ Variedades",CURTA! SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828803.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ThszkCH/HD.png" group-title="Canais ⫸ Variedades",CURTA! HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828802.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/dGkX060/FHD.png" group-title="Canais ⫸ Variedades",CURTA! FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828801.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/dmhmLQ4/cultura-hd.png" group-title="Canais ⫸ Variedades",TV CULTURA FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828800.m3u8
+#EXTINF:-1 tvg-id="woohoo.br" tvg-logo="https://www.campsoft.com.br/wp-content/uploads/2023/09/Woohoo_300x300.png" group-title="Canais ⫸ Variedades",CANAL WOOHOO SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828797.m3u8
+#EXTINF:-1 tvg-id="woohoo.br" tvg-logo="https://www.campsoft.com.br/wp-content/uploads/2023/09/Woohoo_300x300.png" group-title="Canais ⫸ Variedades",CANAL WOOHOO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828796.m3u8
+#EXTINF:-1 tvg-id="woohoo.br" tvg-logo="https://www.campsoft.com.br/wp-content/uploads/2023/09/Woohoo_300x300.png" group-title="Canais ⫸ Variedades",CANAL WOOHOO FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828795.m3u8
+#EXTINF:-1 tvg-id="woohoo.br" tvg-logo="https://www.campsoft.com.br/wp-content/uploads/2023/09/Woohoo_300x300.png" group-title="Canais ⫸ Variedades",CANAL WOOHOO FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828794.m3u8
+#EXTINF:-1 tvg-id="RURALA" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d8/Canal_Rural_logo_2019.png/revision/latest/scale-to-width-down/250?cb=20210115023530" group-title="Canais ⫸ Abertos",CANAL RURAL FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828793.m3u8
+#EXTINF:-1 tvg-id="OFF" tvg-logo="https://i.ibb.co/gMVHW4y/off.png" group-title="Canais ⫸ Variedades",CANAL OFF SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828792.m3u8
+#EXTINF:-1 tvg-id="OFF" tvg-logo="https://i.ibb.co/gMVHW4y/off.png" group-title="Canais ⫸ Variedades",CANAL OFF FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828791.m3u8
+#EXTINF:-1 tvg-id="BOAVONT" tvg-logo="https://i0.wp.com/c1.staticflickr.com/3/2872/33176672224_4325763a21.jpg?resize=500%2C470&ssl=1" group-title="Canais ⫸ Religiosos",BOA VONTADE FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828788.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/DPHnfBwy/Logo-Nova.png" group-title="Canais ⫸ Religiosos",BOA VONTADE HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828787.m3u8
+#EXTINF:-1 tvg-id="BOAVONT" tvg-logo="https://i0.wp.com/c1.staticflickr.com/3/2872/33176672224_4325763a21.jpg?resize=500%2C470&ssl=1" group-title="Canais ⫸ Religiosos",BOA VONTADE SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828786.m3u8
+#EXTINF:-1 tvg-id="BLMBRHD" tvg-logo="https://w7.pngwing.com/pngs/820/427/png-transparent-bloomberg-television-television-channel-dish-network-custom-plan-miscellaneous-television-text-thumbnail.png" group-title="Canais ⫸ Variedades",BLOOMBERG SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828785.m3u8
+#EXTINF:-1 tvg-id="BLOOMBR" tvg-logo="https://w7.pngwing.com/pngs/820/427/png-transparent-bloomberg-television-television-channel-dish-network-custom-plan-miscellaneous-television-text-thumbnail.png" group-title="Canais ⫸ Variedades",BLOOMBERG HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828784.m3u8
+#EXTINF:-1 tvg-id="BLOOMBR" tvg-logo="https://w7.pngwing.com/pngs/820/427/png-transparent-bloomberg-television-television-channel-dish-network-custom-plan-miscellaneous-television-text-thumbnail.png" group-title="Canais ⫸ Variedades",BLOOMBERG FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828783.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/pw6bkvY/FHD.png" group-title="Canais ⫸ Variedades",BIS FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828782.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/27ttRjw/SD.png" group-title="Canais ⫸ Rede Band",BAND CAMPINAS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828781.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Jpnc0yT/FHD.png" group-title="Canais ⫸ Rede Band",BAND CAMPINAS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828780.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/27ttRjw/SD.png" group-title="Canais ⫸ Rede Band",BAND RS
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828779.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/27ttRjw/SD.png" group-title="Canais ⫸ Rede Band",BAND CEARA
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828778.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/27ttRjw/SD.png" group-title="Canais ⫸ Rede Band",BAND CASCAVEL TV TAROBA
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828777.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/27ttRjw/SD.png" group-title="Canais ⫸ Rede Band",BAND MANAIRA PARAIBA
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828776.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/27ttRjw/SD.png" group-title="Canais ⫸ Rede Band",BAND TV TRIBUNA RECIFE [P]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828775.m3u8
+#EXTINF:-1 tvg-id="ASLECHD" tvg-logo="https://lh3.googleusercontent.com/proxy/jEq8Qjy6LUA90uJHq-3xzHYEQvzFdPaJOZ3MdIPd4rytdH4IaPDoiEApNbIaZlP8STseArzcnmil17UE9tKoMJGcJjJpOgVCaWVfOWZtTk1mDGhuK_tN" group-title="Canais ⫸ Abertos",ASSEMBLÉIA LEGISLATIVA SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828772.m3u8
+#EXTINF:-1 tvg-id="ASLECHD" tvg-logo="https://lh3.googleusercontent.com/proxy/jEq8Qjy6LUA90uJHq-3xzHYEQvzFdPaJOZ3MdIPd4rytdH4IaPDoiEApNbIaZlP8STseArzcnmil17UE9tKoMJGcJjJpOgVCaWVfOWZtTk1mDGhuK_tN" group-title="Canais ⫸ Abertos",ASSEMBLÉIA LEGISLATIVA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828771.m3u8
+#EXTINF:-1 tvg-id="ASLECHD" tvg-logo="https://lh3.googleusercontent.com/proxy/jEq8Qjy6LUA90uJHq-3xzHYEQvzFdPaJOZ3MdIPd4rytdH4IaPDoiEApNbIaZlP8STseArzcnmil17UE9tKoMJGcJjJpOgVCaWVfOWZtTk1mDGhuK_tN" group-title="Canais ⫸ Abertos",ASSEMBLÉIA LEGISLATIVA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828770.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/82DSB7F/SD.png" group-title="Canais ⫸ Variedades",Arte 1 SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828769.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/JKQjqJM/FHD.png" group-title="Canais ⫸ Variedades",Arte 1 FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828768.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD TV SANTA CATARINA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828808.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/gwc22jH/H265.png" group-title="Canais ⫸ Variedades",FASHION TV FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828811.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/gwc22jH/H265.png" group-title="Canais ⫸ Variedades",FASHION TV HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828812.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/gwc22jH/H265.png" group-title="Canais ⫸ Variedades",FASHION TV SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828813.m3u8
+#EXTINF:-1 tvg-id="FABB" tvg-logo="https://assets-global.website-files.com/640b40225e0d945eb16904e1/64ff40bf22d84dcd338e9aec_film-and-arts.jpg" group-title="Canais ⫸ Variedades",FILM&ARTS FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828814.m3u8
+#EXTINF:-1 tvg-id="FABB" tvg-logo="https://assets-global.website-files.com/640b40225e0d945eb16904e1/64ff40bf22d84dcd338e9aec_film-and-arts.jpg" group-title="Canais ⫸ Variedades",FILM&ARTS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828815.m3u8
+#EXTINF:-1 tvg-id="FABB" tvg-logo="https://assets-global.website-files.com/640b40225e0d945eb16904e1/64ff40bf22d84dcd338e9aec_film-and-arts.jpg" group-title="Canais ⫸ Variedades",FILM&ARTS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828816.m3u8
+#EXTINF:-1 tvg-id="FABB" tvg-logo="https://assets-global.website-files.com/640b40225e0d945eb16904e1/64ff40bf22d84dcd338e9aec_film-and-arts.jpg" group-title="Canais ⫸ Variedades",FILM&ARTS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828817.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/vQgJnPZ/FHD.png" group-title="Canais ⫸ Esportes⚽",FISH TV FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828818.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/vQgJnPZ/FHD.png" group-title="Canais ⫸ Esportes⚽",FISH TV FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828819.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/sQqfNqZ/HD.png" group-title="Canais ⫸ Esportes⚽",FISH TV HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828820.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/N6DJD4D/SD.png" group-title="Canais ⫸ Esportes⚽",FISH TV SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828821.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/pP2Jfsx/food-network-FHD.png" group-title="Canais ⫸ Variedades",FOOD NETWORK FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828822.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/pP2Jfsx/food-network-FHD.png" group-title="Canais ⫸ Variedades",FOOD NETWORK FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828823.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/jVjNxrb/food-network-HD.png" group-title="Canais ⫸ Variedades",FOOD NETWORK HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828824.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/py9wwkQ/food-network-SD.png" group-title="Canais ⫸ Variedades",FOOD NETWORK SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828825.m3u8
+#EXTINF:-1 tvg-id="jovempannews.br" tvg-logo="https://i.ibb.co/pXLs2kF/B4-CC438-E-6-B28-49-A7-989-A-075427-AD39-AA.jpg" group-title="Canais ⫸ Noticias",JOVEM PAN FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828826.m3u8
+#EXTINF:-1 tvg-id="jovempannews.br" tvg-logo="https://i.ibb.co/pXLs2kF/B4-CC438-E-6-B28-49-A7-989-A-075427-AD39-AA.jpg" group-title="Canais ⫸ Noticias",JOVEM PAN SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828827.m3u8
+#EXTINF:-1 tvg-id="idealtv.br" tvg-logo="https://bot.midiasimples.com.br/storage/504/ideal_tv.png" group-title="Canais ⫸ Variedades",IDEAL TV FHD [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828830.m3u8
+#EXTINF:-1 tvg-id="idealtv.br" tvg-logo="https://bot.midiasimples.com.br/storage/504/ideal_tv.png" group-title="Canais ⫸ Variedades",IDEAL TV FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828831.m3u8
+#EXTINF:-1 tvg-id="idealtv.br" tvg-logo="https://bot.midiasimples.com.br/storage/504/ideal_tv.png" group-title="Canais ⫸ Variedades",IDEAL TV HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828832.m3u8
+#EXTINF:-1 tvg-id="idealtv.br" tvg-logo="https://bot.midiasimples.com.br/storage/504/ideal_tv.png" group-title="Canais ⫸ Variedades",IDEAL TV SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828833.m3u8
+#EXTINF:-1 tvg-id="MRKTTV" tvg-logo="https://yt3.googleusercontent.com/j_dJc_x0qjsnbLS8nygZ5MXeiqptP9EiH7U2--Pd7DJrkctlM8FX5pZc6QGU1lpEV4Gb1Ts8kQ=s900-c-k-c0x00ffffff-no-rj" group-title="Canais ⫸ Variedades",MARKKET SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828834.m3u8
+#EXTINF:-1 tvg-id="MRKTTV" tvg-logo="https://yt3.googleusercontent.com/j_dJc_x0qjsnbLS8nygZ5MXeiqptP9EiH7U2--Pd7DJrkctlM8FX5pZc6QGU1lpEV4Gb1Ts8kQ=s900-c-k-c0x00ffffff-no-rj" group-title="Canais ⫸ Variedades",MARKKET HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828835.m3u8
+#EXTINF:-1 tvg-id="MRKTTV" tvg-logo="https://yt3.googleusercontent.com/j_dJc_x0qjsnbLS8nygZ5MXeiqptP9EiH7U2--Pd7DJrkctlM8FX5pZc6QGU1lpEV4Gb1Ts8kQ=s900-c-k-c0x00ffffff-no-rj" group-title="Canais ⫸ Variedades",MARKKET FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828836.m3u8
+#EXTINF:-1 tvg-id="primeboxbrasil.br" tvg-logo="https://www.guiadetv.com/upload/channel/fkVN5in7FYyvo2shIxmTLTieJLseha7QFAvIo83n.png" group-title="Canais ⫸ Filmes e Séries",PRIME BOX BRAZIL FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828841.m3u8
+#EXTINF:-1 tvg-id="primeboxbrasil.br" tvg-logo="https://www.guiadetv.com/upload/channel/fkVN5in7FYyvo2shIxmTLTieJLseha7QFAvIo83n.png" group-title="Canais ⫸ Filmes e Séries",PRIME BOX BRAZIL HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828842.m3u8
+#EXTINF:-1 tvg-id="primeboxbrasil.br" tvg-logo="https://www.guiadetv.com/upload/channel/fkVN5in7FYyvo2shIxmTLTieJLseha7QFAvIo83n.png" group-title="Canais ⫸ Filmes e Séries",PRIME BOX BRAZIL SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828843.m3u8
+#EXTINF:-1 tvg-id="RAIIS" tvg-logo="https://italianismo.com.br/wp-content/uploads/2020/05/TV-1.png" group-title="Canais ⫸ Variedades",RAI HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828844.m3u8
+#EXTINF:-1 tvg-id="RAIIS" tvg-logo="https://italianismo.com.br/wp-content/uploads/2020/05/TV-1.png" group-title="Canais ⫸ Variedades",RAI SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828845.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/2jHYmRF/FHD.png" group-title="Canais ⫸ Rede SBT",SBT TV TAMBAU PARAIBA
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828846.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/NtGThyK/FHD.png" group-title="Canais ⫸ Rede Record",RECORD TV CORREIO JOAO PESSOA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828847.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD RICTV MARINGA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1844589.m3u8
+#EXTINF:-1 tvg-id="agromais.br" tvg-logo="https://i.ibb.co/ZHtkcwL/HD.png" group-title="Canais ⫸ Rede SBT",SBT TV JORNAL RECIFE
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2023516.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TMHTdtf/SD.png" group-title="Canais ⫸ Rede Record",RECORD TV BELEM SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2041514.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD TV BELEM HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2041515.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/NtGThyK/FHD.png" group-title="Canais ⫸ Rede Record",RECORD TV BELEM FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2041526.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV MIRANTE BALSAS MARANHAO FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144105.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV MIRANTE BALSAS MARANHAO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144106.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sul",GLOBO RBS TV BAGE FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144107.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sul",GLOBO RBS TV BAGE HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144108.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO JUAZEIRO BAHIA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144109.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO JUAZEIRO BAHIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144110.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV SANTA CRUZ ITABUNA BAHIA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144111.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO TV SANTA CRUZ ITABUNA BAHIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144112.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO FEIRA DE SANTANA BAHIA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144113.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO FEIRA DE SANTANA BAHIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144114.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/2jHYmRF/FHD.png" group-title="Canais ⫸ Rede SBT",Tv Cidade Verde Picos FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2150673.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Norte e Noroeste",GLOBO AMAPÁ FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2168410.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Norte e Noroeste",GLOBO AMAPÁ HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2168411.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/xt1P0VPb/FHD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV DIARIO MOGI DAS CRUZES FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2168412.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Sudeste",GLOBO TV DIARIO MOGI DAS CRUZES HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2168413.m3u8
+#EXTINF:-1 tvg-id="72dc03b2-d025-45b2-b51a-e450f50fc602" tvg-logo="https://i.imgur.com/BNQRf2U.png" group-title="Especial ⫸ 24h",Programa -  Silvio Santos
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2170494.m3u8
+#EXTINF:-1 tvg-id="56cbcd08-fd52-4198-a9d4-55bd1625905c" tvg-logo="https://i.imgur.com/LwsCa19.png" group-title="Especial ⫸ 24h",Programa - A Praça é Nossa
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2170495.m3u8
+#EXTINF:-1 tvg-id="7f94c2dc-2313-4693-b413-eb647b0bd239" tvg-logo="https://i.imgur.com/LBZRQQP.png" group-title="Especial ⫸ 24h",Especial - Viagens Mochileiro
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2170496.m3u8
+#EXTINF:-1 tvg-id="7e4b6f17-3a79-488a-9006-11bddb433acb" tvg-logo="https://i.imgur.com/ADXkBja.png" group-title="Especial ⫸ 24h",Programa - Globo Reporter
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2170497.m3u8
+#EXTINF:-1 tvg-id="d6e7b1f1-ab41-415d-8646-c0b11fb91546" tvg-logo="https://i.imgur.com/gL0qJgw.png" group-title="Especial ⫸ 24h",Programa - The Noite
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2170498.m3u8
+#EXTINF:-1 tvg-id="8481486c-7c3b-44d7-b964-b2c9d912fe0e" tvg-logo="https://i.imgur.com/ImhFnj3.png" group-title="Especial ⫸ 24h",Programa - Pânico na Band
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2170508.m3u8
+#EXTINF:-1 tvg-id="d8dfaacd-72b4-406b-912a-38a8b8c41701" tvg-logo="https://i.imgur.com/CXYewIc.png" group-title="Especial ⫸ 24h",Programa - 4 Amigos
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2170509.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bb47Q8x/FHD.png" group-title="Canais ⫸ Premiere⚽",Premiere Clubes FHD ²
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171509.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/rMpy4pR/HD.png" group-title="Canais ⫸ Premiere⚽",Premiere Clubes HD ²
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171510.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bb47Q8x/FHD.png" group-title="Canais ⫸ Premiere⚽",Premiere 2 FHD ²
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171511.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/123cdHq/H265.png" group-title="Canais ⫸ Premiere⚽",Premiere 2 FHD ² [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171513.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/rMpy4pR/HD.png" group-title="Canais ⫸ Premiere⚽",Premiere 2 HD ²
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171514.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/026xb1y/SD.png" group-title="Canais ⫸ Premiere⚽",Premiere 2 SD ²
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171515.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bb47Q8x/FHD.png" group-title="Canais ⫸ Premiere⚽",Premiere 3 FHD ²
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171517.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/123cdHq/H265.png" group-title="Canais ⫸ Premiere⚽",Premiere 3 FHD ² [H265]
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171518.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/rMpy4pR/HD.png" group-title="Canais ⫸ Premiere⚽",Premiere 3 HD ²
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171519.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/026xb1y/SD.png" group-title="Canais ⫸ Premiere⚽",Premiere 3 SD ²
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171520.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bb47Q8x/FHD.png" group-title="Canais ⫸ Premiere⚽",Premiere 4 FHD ²
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171522.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/rMpy4pR/HD.png" group-title="Canais ⫸ Premiere⚽",Premiere 4 HD ²
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171523.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/026xb1y/SD.png" group-title="Canais ⫸ Premiere⚽",Premiere 4 SD ²
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2171524.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/NtGThyK/FHD.png" group-title="Canais ⫸ Rede Record",RECORD RS FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2172402.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD RS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2172403.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TMHTdtf/SD.png" group-title="Canais ⫸ Rede Record",RECORD RS SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2172404.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD TV CIDADE CEARA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2178686.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/RD2DkLz/HD.png" group-title="Canais ⫸ Rede Band",BAND BAHIA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2178813.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Norte e Noroeste",GLOBO TV ANHANGUERA PALMAS TOCANTINS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2293449.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Norte e Noroeste",GLOBO TV ANHANGUERA GURUPI TOCANTINS HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2293450.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://redecapitaltv.com.br/wp-content/uploads/2023/05/JORNAL-ARGUMENTO-2.png" group-title="Canais ⫸ Religiosos",TV Igreja Mundial HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2293978.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/PMXux9H.png" group-title="Canais ⫸ PPV GOAT⚽",GOAT 1
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2294439.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/PMXux9H.png" group-title="Canais ⫸ PPV GOAT⚽",GOAT 2
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2294440.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/PMXux9H.png" group-title="Canais ⫸ PPV GOAT⚽",GOAT 3
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2294441.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/PMXux9H.png" group-title="Canais ⫸ PPV GOAT⚽",GOAT 4
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2294442.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/PMXux9H.png" group-title="Canais ⫸ PPV GOAT⚽",GOAT 5
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2294443.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTOdHsX-0sOrPqmbRTDpB8YzLFaeqdZc95Ww&s" group-title="Canais ⫸ Abertos",TV SENADO FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295400.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTOdHsX-0sOrPqmbRTDpB8YzLFaeqdZc95Ww&s" group-title="Canais ⫸ Abertos",TV SENADO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295401.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.mitvstatic.com/channels/br_tv-camara-hd_m.png" group-title="Canais ⫸ Abertos",TV CAMARA FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295403.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.mitvstatic.com/channels/br_tv-camara-hd_m.png" group-title="Canais ⫸ Abertos",TV CAMARA HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295404.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/ABebFp3.png" group-title="Canais ⫸ SBT+",SBT+ Novelas
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295671.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/ABebFp3.png" group-title="Canais ⫸ SBT+",SBT+ Silvio Santos
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295675.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/ABebFp3.png" group-title="Canais ⫸ SBT+",SBT+ Tvzyn
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295676.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TDKXW0PQ/HD.png" group-title="Canais ⫸ Globo Nordeste",GLOBO PERNAMBUCO HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295678.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/6BJtW82.png" group-title="Canais ⫸ PPV Esportes 1⚽",Apple TV 01
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295679.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/6BJtW82.png" group-title="Canais ⫸ PPV Esportes 1⚽",Apple TV 02
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295680.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/6BJtW82.png" group-title="Canais ⫸ PPV Esportes 1⚽",Apple TV 03
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295681.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/6BJtW82.png" group-title="Canais ⫸ PPV Esportes 1⚽",Apple TV 04
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295682.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD CAMPOS DOS GOYTACAZES HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2296418.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/TMHTdtf/SD.png" group-title="Canais ⫸ Rede Record",RECORD CAMPOS DOS GOYTACAZES SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2296419.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="Canais ⫸ Rede Record",RECORD INTERIOR SP HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2296601.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/NtGThyK/FHD.png" group-title="Canais ⫸ Rede Record",RECORD INTERIOR SP FHD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2296602.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/4P29Gdy/HD.png" group-title="Canais ⫸ Max & Disney+⚽",DISNEY+ 07
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2299191.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/mQC6j1N.jpeg" group-title="Canais ⫸ PPV Cazé⚽",CAZÉ TV 03
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2299548.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/19/f3/9b/19f39bf9-bc3f-dd14-62a3-8450cfe930a6/source/512x512bb.jpg" group-title="Canais ⫸ PPV Estaduais 2025⚽",Nsports HD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2299555.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/19/f3/9b/19f39bf9-bc3f-dd14-62a3-8450cfe930a6/source/512x512bb.jpg" group-title="Canais ⫸ PPV Estaduais 2025⚽",Nsports SD
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/2299556.m3u8
